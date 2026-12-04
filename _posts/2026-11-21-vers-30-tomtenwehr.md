@@ -29,7 +29,7 @@ Und so wurde Mith sogleich zu Ove und Bjørn gerufen, um ihnen bei der Jagd auf 
 
 Unterdessen wurde Rekja Zeuge, wie Toki den Ortsvorsteher Mjall anbrüllte. Zwei Besatzungsmitglieder seien beim Wasserholen spurlos verschwunden. Wohin seien sie verschleppt worden? Mjall wusste es nicht, und so machte Rekja sich auf die Suche. Zuletzt waren die beiden mit Rakhild gesehen worden.
 
-Eine Spur führte zum Bootshaus, doch dort erwartete Rekja ein Hinterhalt. Rakhild, ein Söldner und zwei Dorfbewohner griffen sie an, als sie eine Leiter erklomm. Rekja ließ sich jedoch nicht einschüchtern und ging selbst zum Angriff über. Das laute Kampfgetümmel rief auch die anderen auf den Plan, die eilig zu Hilfe kamen.
+Eine Spur führte zum Bootshaus, doch dort erwartete Rekja ein Hinterhalt. Raghild, ein Söldner und zwei Dorfbewohner griffen sie an, als sie eine Leiter erklomm. Rekja ließ sich jedoch nicht einschüchtern und ging selbst zum Angriff über. Das laute Kampfgetümmel rief auch die anderen auf den Plan, die eilig zu Hilfe kamen.
 
 Inmitten des Trubels flogen wie von Geisterhand Kisten und Werkzeuge durch den Raum. Ein weiterer Tomte hatte sich an Bord eines der Boote versteckt. Und so wurden nicht nur die Verbündeten Veslas – oder des Hexenkönigs? – besiegt, sondern auch ein zweiter der entstellten Tomten in die Schatulle geworfen. Die verschollenen Besatzungsmitglieder fanden sie in Säcken verschnürt, aber ansonsten unversehrt.
 
