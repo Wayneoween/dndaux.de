@@ -166,14 +166,17 @@ def process_file(file, sorted_terms)
   # Process only the body content
   original_body = body.dup
 
-  sorted_terms.each do |entry|
-    term = entry['term']
+  # Single pass (longest terms first in the alternation) so inserted includes are never
+  # re-matched, e.g. "Eisenwald" inside term="Eisenwald-Hexen". First occurrence per term only.
+  terms = sorted_terms.to_h { |entry| [entry['term'].downcase, entry['term']] }
+  pattern = /\b(?:#{sorted_terms.map { |entry| Regexp.escape(entry['term']) }.join('|')})\b/i
+  seen = {}
+  body.gsub!(pattern) do |match|
+    term = terms[match.downcase]
+    next match if seen[term]
 
-    # Simple word boundary regex
-    pattern = /\b#{Regexp.escape(term)}\b/i
-
-    # Replace only the first occurrence with a glossary include
-    body.sub!(pattern, "{% include glossary_tooltip.html term=\"#{term}\" %}") if body.match?(pattern)
+    seen[term] = true
+    "{% include glossary_tooltip.html term=\"#{term}\" %}"
   end
 
   # Reconstruct the file content if body was modified
