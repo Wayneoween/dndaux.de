@@ -1,16 +1,67 @@
 <script>
-  // Touch screens have no hover: the first tap on a glossary term shows its
-  // tooltip, a second tap opens the glossary entry, a tap elsewhere closes it.
-  if (window.matchMedia('(hover: none)').matches) {
-    document.addEventListener('click', function (event) {
-      var link = event.target.closest('.jekyll-glossary');
-      document.querySelectorAll('.jekyll-glossary.is-open').forEach(function (open) {
-        if (open !== link) open.classList.remove('is-open');
+  (function () {
+    var TERM = '.jekyll-glossary';
+
+    function closeAll(except) {
+      document.querySelectorAll(TERM + '.is-open').forEach(function (open) {
+        if (open !== except) open.classList.remove('is-open');
       });
-      if (link && !link.classList.contains('is-open')) {
-        event.preventDefault();
-        link.classList.add('is-open');
-      }
+    }
+
+    // Touch screens have no hover: the first tap on a term opens its tooltip as
+    // a sheet, a second tap opens the glossary entry, a tap elsewhere or
+    // scrolling on closes it.
+    if (window.matchMedia('(hover: none)').matches) {
+      var openedAt = 0;
+      document.addEventListener('click', function (event) {
+        var link = event.target.closest(TERM);
+        closeAll(link);
+        if (link && !link.classList.contains('is-open')) {
+          event.preventDefault();
+          link.classList.add('is-open');
+          openedAt = window.scrollY;
+        }
+      });
+      window.addEventListener(
+        'scroll',
+        function () {
+          if (Math.abs(window.scrollY - openedAt) > 60) closeAll(null);
+        },
+        { passive: true }
+      );
+    }
+
+    // Keep the hover tooltip inside the window: align it to the term's edge
+    // near the sides, and open it below the term near the top.
+    function place(link) {
+      var rect = link.getBoundingClientRect();
+      var centre = rect.left + rect.width / 2;
+      var half = 175 + 16; // half of max-width plus a margin
+      link.classList.toggle('tip-start', centre - half < 0);
+      link.classList.toggle('tip-end', centre + half > document.documentElement.clientWidth);
+      link.classList.toggle('tip-below', rect.top < 180);
+    }
+
+    ['mouseover', 'focusin'].forEach(function (type) {
+      document.addEventListener(type, function (event) {
+        var link = event.target.closest && event.target.closest(TERM);
+        if (link) place(link);
+      });
     });
-  }
+
+    // Escape dismisses a tooltip shown by hover, focus or tap (WCAG 1.4.13).
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape') return;
+      closeAll(null);
+      document.querySelectorAll(TERM + ':hover, ' + TERM + ':focus').forEach(function (link) {
+        link.classList.add('tip-dismissed');
+      });
+    });
+    ['mouseout', 'focusout'].forEach(function (type) {
+      document.addEventListener(type, function (event) {
+        var link = event.target.closest && event.target.closest(TERM);
+        if (link) link.classList.remove('tip-dismissed');
+      });
+    });
+  })();
 </script>

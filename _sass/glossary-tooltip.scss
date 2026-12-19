@@ -56,9 +56,40 @@
   display: block;
 }
 
+/* Placement near the window edges (classes set by
+   _includes/glossary_tooltip_script.html on hover and focus). */
+.jekyll-glossary.tip-start::after {
+  left: 0;
+  transform: none;
+}
+
+.jekyll-glossary.tip-end::after {
+  left: auto;
+  right: 0;
+  transform: none;
+}
+
+.jekyll-glossary.tip-below::after {
+  bottom: auto;
+  top: 125%;
+}
+
+.jekyll-glossary.tip-below::before {
+  bottom: auto;
+  top: calc(125% - 16px);
+  border-color: transparent transparent var(--text, #333) transparent;
+}
+
+/* Escape hides the tooltip until the pointer or focus leaves the term. */
+.jekyll-glossary.tip-dismissed::after,
+.jekyll-glossary.tip-dismissed::before {
+  display: none;
+}
+
 /* Touch screens: the first tap opens the tooltip (.is-open, set by
-   _includes/glossary_touch.html) as a sheet along the bottom edge, so it never
-   clips at the screen edge. A second tap opens the glossary entry. */
+   _includes/glossary_tooltip_script.html) as a sheet along the bottom edge, so it never
+   clips at the screen edge. A second tap opens the glossary entry. This block
+   comes last so it wins over the edge placement classes above. */
 @media (hover: none) {
   .jekyll-glossary:hover::after,
   .jekyll-glossary:hover::before,
