@@ -4,6 +4,7 @@ title: Geschichten
 position: 2
 ---
 
+{% include post_nav_mode.html mode='category' %}
 {% assign stories_posts = site.categories.stories | sort: 'date' %}
 
 {% if stories_posts and stories_posts.size > 0 %}

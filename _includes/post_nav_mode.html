@@ -1,0 +1,10 @@
+{%- comment -%}
+  Remembers which list the reader came from, so a post's previous/next links
+  follow that list (see _includes/blog/post_nav.liquid).
+  Usage: {% include post_nav_mode.html mode='all' %} or mode='category'. Single quotes: the theme copies the raw page source into an unescaped meta attribute.
+{%- endcomment -%}
+<script>
+  try {
+    sessionStorage.setItem('postNav', '{{ include.mode }}');
+  } catch (e) {}
+</script>

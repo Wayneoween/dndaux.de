@@ -1,19 +1,86 @@
-<div id="post-nav">
-    {% if page.next.url %}
-    <div id="next-post">
-        <a alt="{{ page.next.title }}" href="{{ page.next.url | relative_url | default: 'none' }}">
-            <p>{{ site.data.language.str_next_post | default: "Next post" }}</p>
-            {{ page.next.title }}
-        </a>
+{%- comment -%}
+  Two sets of previous/next links, one shown at a time:
+  - "all": every post in date order (Einklang, Vers, Einklang, ...), as listed
+    on the home page. Shown by default and without JavaScript.
+  - "category": only posts of the same category (Vers to Vers, Einklang to
+    Einklang), as listed on Saga and Geschichten.
+  The list page the reader last came from stores its mode in sessionStorage
+  (_includes/post_nav_mode.html). site.categories lists newest first.
+{%- endcomment -%}
+{%- assign nav_category = page.categories | first -%}
+{%- assign nav_posts = site.categories[nav_category] -%}
+{%- if nav_category == 'verse' -%}
+  {%- assign nav_noun = 'Vers' -%}
+  {%- assign nav_index_title = 'Alle Verse in der Saga' -%}
+  {%- assign nav_index_url = '/saga/' -%}
+{%- else -%}
+  {%- assign nav_noun = 'Einklang' -%}
+  {%- assign nav_index_title = 'Alle Geschichten' -%}
+  {%- assign nav_index_url = '/stories/' -%}
+{%- endif -%}
+{%- assign nav_newer = nil -%}
+{%- assign nav_older = nil -%}
+{%- for nav_post in nav_posts -%}
+  {%- if nav_post.url == page.url -%}
+    {%- if forloop.index0 > 0 -%}
+      {%- assign nav_i = forloop.index0 | minus: 1 -%}
+      {%- assign nav_newer = nav_posts[nav_i] -%}
+    {%- endif -%}
+    {%- assign nav_i = forloop.index0 | plus: 1 -%}
+    {%- assign nav_older = nav_posts[nav_i] -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+<nav id="post-nav" aria-label="Weiterlesen">
+    <div class="post-nav-set" data-nav="all">
+        {% if page.next.url %}
+        <div class="post-nav-next">
+            <a href="{{ page.next.url | relative_url }}">
+                <p>{{ site.data.language.str_next_post }}</p>
+                {{ page.next.title }}
+            </a>
+        </div>
+        {% endif %}
+        {% if page.previous.url %}
+        <div class="post-nav-prev">
+            <a href="{{ page.previous.url | relative_url }}">
+                <p>{{ site.data.language.str_previous_post }}</p>
+                {{ page.previous.title }}
+            </a>
+        </div>
+        {% endif %}
     </div>
-    {% endif %}
 
-    {% if page.previous.url %}
-    <div id="previous-post">
-        <a alt="{{ page.previous.title }}" href="{{ page.previous.url | relative_url | default: 'none' }}">
-            <p>{{ site.data.language.str_previous_post | default: "Previous post"}}</p>
-            {{ page.previous.title }}
-        </a>
+    <div class="post-nav-set" data-nav="category" hidden>
+        {% if nav_newer %}
+        <div class="post-nav-next">
+            <a href="{{ nav_newer.url | relative_url }}">
+                <p>Nächster {{ nav_noun }}</p>
+                {{ nav_newer.title }}
+            </a>
+        </div>
+        {% endif %}
+        {% if nav_older %}
+        <div class="post-nav-prev">
+            <a href="{{ nav_older.url | relative_url }}">
+                <p>Vorheriger {{ nav_noun }}</p>
+                {{ nav_older.title }}
+            </a>
+        </div>
+        {% endif %}
     </div>
-    {% endif %}
-</div>
+
+    <a class="post-nav-index" href="{{ nav_index_url | relative_url }}">{{ nav_index_title }}</a>
+</nav>
+<script>
+  (function () {
+    var mode;
+    try {
+      mode = sessionStorage.getItem('postNav');
+    } catch (e) {}
+    if (mode !== 'category') return;
+    document.querySelectorAll('#post-nav .post-nav-set').forEach(function (set) {
+      set.hidden = set.getAttribute('data-nav') !== mode;
+    });
+  })();
+</script>

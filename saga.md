@@ -5,6 +5,7 @@ description: Chronologische Übersicht aller Vers-Spielberichte (Abendposts)
 position: 1
 ---
 
+{% include post_nav_mode.html mode='category' %}
 {% assign saga_posts = site.categories.verse | sort: 'date' %}
 
 {% if saga_posts and saga_posts.size > 0 %}
