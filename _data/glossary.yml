@@ -608,17 +608,80 @@ glossary:
     image: ''
     image_alt: Oda, Jarlin der Örn
     url: ''
-  - term: Embla
-    definition: Sucherin der Zaubererkonklave auf Drifthall.
-    more: Eine talentierte Magierin, die magische Gegenstände an Reisende verkauft.
-    type: Person
-    image: '/assets/images/embla.png'
-    image_alt: Embla, die Suchende
+  - term: Brunnen der Weisheit
+    definition: Heilige Quelle der Völv. Der Legende nach opferte Aldyhn hier ihr Auge.
+    more: Die Frostriesin Hlammi begrub ihn unter einem Gletscher. Eine Prophezeiung schickte Ove mit seiner Walkürenfeder hierher.
+    type: Ort
+    image: ''
+    image_alt: Der Brunnen der Weisheit
     url: ''
-  - term: Hafbjorn
-    definition: Bärenähnlicher Tiergeborener-Krieger auf Drifthall.
-    more: Ein massiger, höflicher Krieger, der seinesgleichen sucht.
+  - term: Thonir
+    definition: Sohn von Aldyhn und größter Held der Vanir. Er fiel in der Schlacht gegen Boða.
+    more: Die Krieger glauben, dass Walküren die gefallenen Helden in seine ewigen Hallen tragen.
+    type: Legende
+    image: ''
+    image_alt: Thonir, Sohn von Aldyhn
+    url: ''
+  - term: Skeio
+    definition: Getreidehafen der Tvar an der Schlangensee. Auf dem Friedhof steht ein Denkmal für Jarl Torkel.
+    more: Legt sich nachts rotes Licht über das Dorf, verschwinden Bewohner, und am nächsten Morgen erinnert sich niemand daran.
+    type: Ort
+    image: ''
+    image_alt: Das Dorf Skeio
+    url: ''
+  - term: Vesla
+    definition: Sechsarmige Jötunn, die im Wald bei Skeio haust. Von ihr geht der Fluch über dem Dorf aus.
+    more: Sie hat Hörner, das Gesicht einer alten Frau und ein Maul voller Zähne. Ein abgetrennter Arm von ihr wurde zu einem riesigen Ungetüm.
     type: Person
-    image: '/assets/images/hafbjorn.png'
-    image_alt: Hafbjorn der Bär
+    image: ''
+    image_alt: Vesla im Wald bei Skeio
+    url: ''
+  - term: Tomte
+    definition: Kleine Hausgeister, die in Höfen und Hallen wohnen und den Leuten still zur Hand gehen.
+    more: In Skeio sind die meisten verschwunden. An ihrer Stelle schleichen entstellte Abbilder mit verwachsenen Zähnen umher, die Twistums.
+    type: Volk
+    image: ''
+    image_alt: Ein Tomte
+    url: ''
+  - term: Asvard
+    definition: Söldnerführer und Mörder von Kudruns Kriegerfamilie. Die Schicksalsträger verschonten ihn in Nirgendwo.
+    more: Inzwischen soll er als Pirat die Schlangensee unsicher machen und hat das Hjemskip von Salvor Skirloke überfallen.
+    type: Person
+    image: ''
+    image_alt: Asvard der Söldner
+    url: ''
+  - term: Rud
+    definition: Blinder Gnom, den die Schicksalsträger aus der Gefangenschaft der Eisenwald-Hexen befreiten.
+    more: Er kam durch den Regenbogenspeer aus einer Welt, die die Jötunn bereits vernichtet haben.
+    type: Person
+    image: ''
+    image_alt: Rud der Gnom
+    url: ''
+  - term: Torkel
+    definition: Einstiger Jarl der Tvar und Zwillingsbruder von Berghild. Er starb an einer seltsamen Krankheit.
+    more: Auf dem Thing wurde eine Nadel vorgelegt, mit der er vergiftet worden sein soll. In Skeio steht ein Denkmal für ihn.
+    type: Person
+    image: ''
+    image_alt: Jarl Torkel der Tvar
+    url: ''
+  - term: Salvor Skirloke
+    definition: Tallfolk-Händlerin, die sich die erfolgreichste der Schlangensee nennt. Schwester der gefallenen Xisa.
+    more: Piraten unter Asvard überfielen ihr Hjemskip. Sie verspricht eine Belohnung, wenn ihre Waren zurückkommen.
+    type: Person
+    image: ''
+    image_alt: Salvor Skirloke, Händlerin der Tallfolk
+    url: ''
+  - term: Kekkel
+    definition: Uralter Turm auf einer Vulkaninsel in der Schlangensee. Hier begegneten sich die Schicksalsträger zum ersten Mal.
+    more: Er lag jahrhundertelang unter Lavastein. In seinem Inneren zeigte eine Welt unter Glas den Untergang einer anderen Welt.
+    type: Ort
+    image: ''
+    image_alt: Der Turm von Kekkel
+    url: ''
+  - term: Hallwik
+    definition: Größte feste Stadt der Krieger und Hauptstadt der Hallharn, an der Bucht der Seufzer.
+    more: Hier wuchs Rekja bei Hrolfs Familie auf. Mutter Guhnbarg vermutet dort noch zwei verborgene Hexen.
+    type: Ort
+    image: ''
+    image_alt: Die Stadt Hallwik
     url: ''
