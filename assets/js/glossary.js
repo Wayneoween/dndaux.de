@@ -140,17 +140,7 @@ document.addEventListener('DOMContentLoaded', function () {
           clearButton.click();
         }
 
-        const targetRect = target.getBoundingClientRect();
-        const currentScrollY = window.pageYOffset;
-
-        // Position the target about 80px from the top for better visibility
-        const offset = 80;
-        const targetY = currentScrollY + targetRect.top - offset;
-
-        window.scrollTo({
-          top: Math.max(0, targetY),
-          behavior: 'smooth',
-        });
+        scrollToEntry(target, 'smooth');
       }
     });
   });
@@ -188,10 +178,26 @@ document.addEventListener('DOMContentLoaded', function () {
       initialSearch = urlParams.get('search');
     }
 
-    // Check for a hash in the URL
+    // A hash that names an entry (#term-..., as the tooltips link) jumps to it.
+    // Any other hash is used as the filter text.
     if (hash) {
-      const hashTerm = hash.replace('#', '').toLowerCase();
-      initialSearch = decodeURIComponent(hashTerm);
+      const rawHash = hash.slice(1);
+      let decodedHash = rawHash;
+      try {
+        decodedHash = decodeURIComponent(rawHash);
+      } catch (e) {
+        // Keep the raw hash when it is not valid percent-encoding
+      }
+
+      const hashTarget = document.getElementById(rawHash) || document.getElementById(decodedHash);
+      if (hashTarget) {
+        initialSearch = '';
+        scrollToEntry(hashTarget, 'auto');
+        // Images above the entry load later and push it down. Jump again then.
+        window.addEventListener('load', () => scrollToEntry(hashTarget, 'auto'));
+      } else {
+        initialSearch = decodedHash.toLowerCase();
+      }
     }
 
     if (initialSearch) {
@@ -201,6 +207,15 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 });
+
+// Scroll an entry to about 80px below the top and mark it as the current one
+function scrollToEntry(target, behavior) {
+  document.querySelectorAll('.glossary-entry.is-target').forEach(el => el.classList.remove('is-target'));
+  target.classList.add('is-target');
+
+  const targetY = window.pageYOffset + target.getBoundingClientRect().top - 80;
+  window.scrollTo({ top: Math.max(0, targetY), behavior });
+}
 
 // Modal functions
 window.openImageModal = function (src, alt) {

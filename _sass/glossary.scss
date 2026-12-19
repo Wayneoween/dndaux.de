@@ -224,6 +224,12 @@
   border-bottom: 3px solid var(--link, #4a90e2);
 }
 
+/* The entry a tooltip or index link jumped to */
+.glossary-entry.is-target {
+  outline: 2px solid var(--link, #0072b5);
+  outline-offset: 2px;
+}
+
 /* Basic glossary entry styling */
 .glossary-entry {
   margin-bottom: 1.5rem;
