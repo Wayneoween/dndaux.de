@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Einklang: Das letzte Gefecht"
-date: 2026-11-07 14:00:00 +0100
+date: 2026-11-21 14:00:00 +0100
 draft: false
 categories: [stories]
 story: Legends of the Lost Lands (Otis, Appendix L)
