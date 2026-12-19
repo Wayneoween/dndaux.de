@@ -17,7 +17,7 @@
 {%- endfor -%}
 {%- if found_entry -%}
 {%- capture heading -%}{{ found_entry.term }}{% if found_entry.type %} ({{ found_entry.type }}){% endif %}{%- endcapture -%}
-<a class="jekyll-glossary" href="{{ '/glossary/' | absolute_url }}?search={{ found_entry.term | url_encode }}" target="_blank" data-glossary-heading="{{ heading | escape }}" data-glossary-definition="{{ found_entry.definition | escape }}">{{ display_text }}</a>
+<a class="jekyll-glossary" href="{{ '/glossary/' | absolute_url }}?search={{ found_entry.term | url_encode }}" data-glossary-heading="{{ heading | escape }}" data-glossary-definition="{{ found_entry.definition | escape }}">{{ display_text }}</a>
 {%- else -%}
 <span class="glossary-term-not-found" title="Term '{{ include.term }}' not found in glossary">{{ display_text }}</span>
 {%- endif -%}

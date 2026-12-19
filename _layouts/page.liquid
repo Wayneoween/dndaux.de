@@ -38,3 +38,5 @@ layout: default
     {% capture _tags %}{% include default/tags_list.liquid tags=tag_list %}{% endcapture %}
     {{ _tags | split: " " | join: " " }}
 </article>
+
+{% include glossary_touch.html %}

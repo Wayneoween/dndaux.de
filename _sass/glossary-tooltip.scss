@@ -13,8 +13,7 @@
 .jekyll-glossary::after {
   content: attr(data-glossary-heading) '\a' attr(data-glossary-definition);
   white-space: pre-line;
-  visibility: hidden;
-  opacity: 0;
+  display: none;
   width: max-content;
   max-width: 350px;
   background-color: var(--text, #333);
@@ -32,18 +31,12 @@
   bottom: 125%;
   left: 50%;
   transform: translateX(-50%);
-
-  /* Smooth transition */
-  transition:
-    opacity 0.3s ease-in-out,
-    visibility 0.3s ease-in-out;
 }
 
 /* Arrow pointing down from tooltip */
 .jekyll-glossary::before {
   content: '';
-  visibility: hidden;
-  opacity: 0;
+  display: none;
   position: absolute;
   z-index: 1000;
   bottom: calc(125% - 16px);
@@ -52,18 +45,43 @@
   border-width: 8px;
   border-style: solid;
   border-color: var(--text, #333) transparent transparent transparent;
-  transition:
-    opacity 0.3s ease-in-out,
-    visibility 0.3s ease-in-out;
 }
 
-/* Show the tooltip on hover or keyboard focus */
+/* Show the tooltip on hover or keyboard focus. Hidden tooltips use display: none
+   so they take no space; visibility: hidden still widened the page on phones. */
 .jekyll-glossary:hover::after,
 .jekyll-glossary:hover::before,
 .jekyll-glossary:focus::after,
 .jekyll-glossary:focus::before {
-  visibility: visible;
-  opacity: 1;
+  display: block;
+}
+
+/* Touch screens: the first tap opens the tooltip (.is-open, set by
+   _includes/glossary_touch.html) as a sheet along the bottom edge, so it never
+   clips at the screen edge. A second tap opens the glossary entry. */
+@media (hover: none) {
+  .jekyll-glossary:hover::after,
+  .jekyll-glossary:hover::before,
+  .jekyll-glossary:focus::after,
+  .jekyll-glossary:focus::before {
+    display: none;
+  }
+
+  /* The theme's a:hover filter would make the link the containing block of the
+     fixed sheet and squeeze it to the link's width. */
+  .jekyll-glossary.is-open {
+    filter: none;
+  }
+
+  .jekyll-glossary.is-open::after {
+    content: attr(data-glossary-heading) '\a' attr(data-glossary-definition) '\a\a' 'Nochmal tippen öffnet den Glossar-Eintrag.';
+    display: block;
+    position: fixed;
+    inset: auto 1rem 1rem;
+    width: auto;
+    max-width: none;
+    transform: none;
+  }
 }
 
 /* Style for terms not found in glossary */

@@ -1,0 +1,16 @@
+<script>
+  // Touch screens have no hover: the first tap on a glossary term shows its
+  // tooltip, a second tap opens the glossary entry, a tap elsewhere closes it.
+  if (window.matchMedia('(hover: none)').matches) {
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('.jekyll-glossary');
+      document.querySelectorAll('.jekyll-glossary.is-open').forEach(function (open) {
+        if (open !== link) open.classList.remove('is-open');
+      });
+      if (link && !link.classList.contains('is-open')) {
+        event.preventDefault();
+        link.classList.add('is-open');
+      }
+    });
+  }
+</script>
