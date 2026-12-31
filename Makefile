@@ -29,7 +29,7 @@ clean:
 	$(RM) -rf _site/*
 
 serve:
-	bundle exec jekyll serve --drafts --livereload --future
+	bundle exec jekyll serve --drafts --unpublished --livereload --future
 
 test:
 	bundle exec jekyll build --destination _test

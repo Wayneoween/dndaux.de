@@ -26,17 +26,17 @@ collections:
     sortable_fields: ['title', 'date']
     view_filters:
       - label: 'Drafts'
-        field: 'draft'
-        pattern: true
+        field: 'published'
+        pattern: false
     editor:
       preview: false
     fields:
       - { label: 'Layout', name: 'layout', widget: 'hidden', default: 'post' }
       - { label: 'Title', name: 'title', widget: 'string' }
       - { label: 'Publish Date', name: 'date', widget: 'datetime' }
-      - { label: 'Feature Image', name: 'feature-img', widget: 'image', required: false, allow_multiple: false, hint: 'Main featured image that spans full-width of the page' }
+      - { label: 'Feature Image', name: 'feature-img', widget: 'image', required: false, multiple: false, hint: 'Main featured image that spans full-width of the page' }
       - { label: 'Last Modified', name: 'last_modified', widget: 'datetime', required: false, hint: 'When the post was last updated (optional)' }
-      - { label: 'Draft', name: 'draft', widget: 'boolean', required: false, default: false, hint: 'Set to true to save as draft' }
+      - { label: 'Published', name: 'published', widget: 'boolean', default: true, hint: 'Turn off to save as a draft' }
       - {
           label: 'Body',
           name: 'body',
@@ -78,6 +78,6 @@ collections:
               - { label: 'Definition', name: 'definition', widget: 'text', rows: 3, hint: 'Short definition shown in tooltips' }
               - { label: 'More Info', name: 'more', widget: 'text', rows: 6, required: false, hint: 'Extended information shown only in glossary page (optional)' }
               - { label: 'Type', name: 'type', widget: 'select', options: ['Ereignis', 'Gegenstand', 'Klan', 'Ort', 'Person', 'Vanir', 'Jötunn'], default: 'Person' }
-              - { label: 'Image', name: 'image', widget: 'image', required: false, allow_multiple: false, hint: 'Upload an image for this glossary term' }
+              - { label: 'Image', name: 'image', widget: 'image', required: false, multiple: false, hint: 'Upload an image for this glossary term' }
               - { label: 'Image Alt Text', name: 'image_alt', widget: 'string', required: false, hint: 'Description for accessibility' }
               - { label: 'Reference URL', name: 'url', widget: 'string', required: false }

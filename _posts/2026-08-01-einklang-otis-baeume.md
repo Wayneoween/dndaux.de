@@ -2,7 +2,7 @@
 layout: post
 title: "Einklang: Nicht unähnlich mir selbst"
 date: 2026-08-15 14:00:00 +0200
-draft: true
+published: false
 categories: [stories]
 story: Otis über die Eisenherz-Bäume (Zitat Kap. 5, ausgebaut)
 ---
