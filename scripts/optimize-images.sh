@@ -16,7 +16,7 @@ optimize_pngs() {
     echo "🔄 Optimizing PNG files..."
 
     for png_file in "$IMAGES_DIR"/*.png; do
-        if [ -f "$png_file" ]; then
+        if [[ -f "$png_file" && ! -L "$png_file" ]]; then
             local filename=$(basename "$png_file")
 
             # Get original size
@@ -50,7 +50,7 @@ optimize_jpgs() {
     echo "🔄 Optimizing JPG files..."
 
     for jpg_file in "$IMAGES_DIR"/*.jpg "$IMAGES_DIR"/*.jpeg; do
-        if [ -f "$jpg_file" ]; then
+        if [[ -f "$jpg_file" && ! -L "$jpg_file" ]]; then
             local filename=$(basename "$jpg_file")
 
             # Get original size
@@ -79,8 +79,8 @@ optimize_jpgs() {
 }
 
 # Function to optimize WebP files (if cwebp is available)
-optimize_webps() {
-    local count=0
+optimize_webps() (
+    local count=0 temp_dir temp_file original_size new_size
 
     # Check if cwebp is available
     if ! command -v cwebp &> /dev/null; then
@@ -90,44 +90,41 @@ optimize_webps() {
 
     echo "🔄 Optimizing WebP files..."
 
+    temp_dir=$(mktemp -d "$IMAGES_DIR/.webp.XXXXXXXX")
+    trap 'rm -rf -- "$temp_dir"' EXIT
+    temp_file="$temp_dir/output.webp"
+
     for webp_file in "$IMAGES_DIR"/*.webp; do
-        if [ -f "$webp_file" ]; then
-            local filename=$(basename "$webp_file")
+        [[ -f "$webp_file" && ! -L "$webp_file" ]] || continue
+        local filename=${webp_file##*/}
+        original_size=$(stat --format=%s "$webp_file")
 
-            # Get original size
-            local original_size=$(stat --format=%s "$webp_file")
-
-            # Create temporary file for optimization
-            local temp_file="${webp_file}.tmp"
-
-            # Optimize with cwebp (quality 85, lossless for graphics)
-            echo "⚡ Optimizing: $filename"
-            cwebp -q 85 -quiet "$webp_file" -o "$temp_file"
-
-            # Check if optimization was successful and file is smaller
-            if [ -f "$temp_file" ]; then
-                local new_size=$(stat --format=%s "$temp_file")
-
-                if [ $new_size -lt $original_size ]; then
-                    local saved=$((original_size - new_size))
-                    local percent=$((saved * 100 / original_size))
-
-                    mv "$temp_file" "$webp_file"
-                    echo "✅ $filename: saved ${saved} bytes (${percent}%)"
-                else
-                    rm "$temp_file"
-                    echo "ℹ️  $filename: already optimized"
-                fi
-            else
-                echo "⚠️  $filename: optimization failed"
-            fi
-
-            count=$((count + 1))
+        echo "⚡ Optimizing: $filename"
+        cwebp -q 85 -quiet "$webp_file" -o "$temp_file"
+        if [[ ! -f "$temp_file" || -L "$temp_file" || ! -s "$temp_file" ]]; then
+            echo "⚠️  $filename: optimization failed"
+            exit 1
         fi
+
+        new_size=$(stat --format=%s "$temp_file")
+        if (( new_size < original_size )); then
+            if command -v webpinfo &> /dev/null; then
+                webpinfo -quiet "$temp_file"
+            fi
+            local saved=$((original_size - new_size))
+            local percent=$((saved * 100 / original_size))
+
+            mv -T -- "$temp_file" "$webp_file"
+            echo "✅ $filename: saved ${saved} bytes (${percent}%)"
+        else
+            rm "$temp_file"
+            echo "ℹ️  $filename: already optimized"
+        fi
+        count=$((count + 1))
     done
 
     echo "📊 Optimized $count WebP files"
-}
+)
 
 # Function to show optimization summary
 show_summary() {
@@ -138,6 +135,11 @@ show_summary() {
 }
 
 # Main execution
+if [[ -L assets || -L "$IMAGES_DIR" ]]; then
+    echo "❌ Error: refusing to optimize through a symbolic link"
+    exit 1
+fi
+
 if [ ! -d "$IMAGES_DIR" ]; then
     echo "❌ Error: $IMAGES_DIR directory not found!"
     exit 1
