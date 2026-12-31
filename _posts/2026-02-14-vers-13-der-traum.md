@@ -11,9 +11,9 @@ session: 13
 categories: [verse]
 ---
 
-Trandil war nicht mehr Herr seines Verstandes. Er lamentierte, über das Schicksal, dass im befahl die Welt mit Feuer zu reinigen, den König des Eisens, der ihn nach Fallegur gesandt hatte, über den Riss in der Welt, und über Ove, der ein einen „Gefallener“ sei.
+Trandil war nicht mehr Herr seines Verstandes. Er lamentierte über das Schicksal, das ihm befahl, die Welt mit Feuer zu reinigen, den König des Eisens, der ihn nach Fallegur gesandt hatte, über den Riss in der Welt, und über Ove, der ein „Gefallener“ sei.
 
-Aber es war zu spät für Worte. Nur im Kampf, konnte das Schicksal Fallegurs gesühnt und vielleicht gewendet werden. Trandil, Herr über die Flammen, rief Feuerelementare und andere Diener herbei. Er trug Handschuhe aus Lava, die ihm unnatürliche Stärke verliehen.
+Aber es war zu spät für Worte. Nur im Kampf konnte das Schicksal Fallegurs gesühnt und vielleicht gewendet werden. Trandil, Herr über die Flammen, rief Feuerelementare und andere Diener herbei. Er trug Handschuhe aus Lava, die ihm unnatürliche Stärke verliehen.
 Aber gegen die Übermacht von Bjørn, Rekja, Kudrun und Ove und gegen den gerechten Zorn Finnans vermochte er nicht zu bestehen.
 
 Als sein Leben schwand, sprach er eine letzte Drohung: „Der König wird euch finden. Seine Dornen wachsen überall.“ Und selbst sein toter Leib war von Dornen durchzogen, von Dornen
@@ -23,11 +23,11 @@ Sein Körper wurde der Lava übergeben, auf dass seine unheilige Präsenz auf di
 
 Am folgenden Tage halfen die Helden den Überlebenden Fallegurs, soweit es ihnen möglich war. Auch Pferde und Ziege wurden aus den Tiefen befreit.
 
-Doch das Ende der Welt drohte unvermindert, und so setzten sie die Segel. Ihr Ziel Rockpike und die gefangen Walküre.
+Doch das Ende der Welt drohte unvermindert, und so setzten sie die Segel. Ihr Ziel Rockpike und die gefangene Walküre.
 
 Aber lang bevor sie ihr Ziel erreichten, zog dichtester Nebel über die Schlangensee und ihr Schiff strandete an einer Küste, die auf keiner Karte verzeichnet war. Dort erhob sich im Dunst ein Turm aus Eisenholz.
 
-Und Rekja erkannte den Ort, denn sie hatte ihn im Turm von Kekkel gesehen. Hier, so glaubte sie, würde sie den Hexenkönig finden. Aber noch war der Tag nicht gekommen, den sie erkannte, dass all dies ein Traum war — aber nicht der ihre.
+Und Rekja erkannte den Ort, denn sie hatte ihn im Turm von Kekkel gesehen. Hier, so glaubte sie, würde sie den Hexenkönig finden. Aber noch war der Tag nicht gekommen, an dem sie erkannte, dass all dies ein Traum war — aber nicht der ihre.
 
 Siddhe, die darauf bestanden hatte, die Helden zu begleiten, sprach, sie fühle sich hier wie zu Hause. Aber es war ein ungewöhnliches Zuhause:
 
@@ -45,6 +45,6 @@ Im Obergeschoss ein Raum mit hunderten geschnitzten Masken, eine jede mit hungri
 
 Und im Treppenhaus hing das Gemälde eines schmächtigen Mannes, scheinbar eingeschüchtert von einer großen Frau mit gewaltiger Axt und umgeben von dunklen Gestalten.
 
-Sein Antlitz glich einer jüngeren Variante des Eisenkopfes von Mirgil, den die Helden vor Wochen in einem anderen Turm am Strand einer anderen Insel gefunden hatten.
+Sein Antlitz glich einer jüngeren Variante des Eisenkopfes von Mirgal, den die Helden vor Wochen in einem anderen Turm am Strand einer anderen Insel gefunden hatten.
 
-Aber in seinen Gesichtzügen sah man auch eine Spur von Siddhe.
+Aber in seinen Gesichtszügen sah man auch eine Spur von Siddhe.

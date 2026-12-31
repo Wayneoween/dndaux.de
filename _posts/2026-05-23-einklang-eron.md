@@ -13,7 +13,7 @@ story: Custom - Eron
 >
 > Dieses Lied erzählt von Eron. Kein berühmter Mann. Kein Held der hundert
 > Raubzüge. Kein Jarl. Er war ein einfacher Mann. Aber er trug eine Frage in
-> sich, eine einzige, die er nicht los wurde. Die ihn nicht schlafen ließ, wenn
+> sich, eine einzige, die er nicht loswurde. Die ihn nicht schlafen ließ, wenn
 > er sich hinlegte.
 >
 > Niemand wusste, wie die Frage lautete. Eron sprach mit keinem darüber. Aber

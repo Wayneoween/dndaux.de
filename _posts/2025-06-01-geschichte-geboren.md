@@ -22,8 +22,8 @@ story: Birthed by Primal Magic
 > ihrer Vergangenheit, ihren Überzeugungen, ihrer ganzen Lebensweise
 > übriggeblieben war.
 >
-> An der Seite von Boða stand Mirgal, dessen früheren Verräte seine ehemaligen
-> Vanir-Verbündeten bereits geschwächt hatten. Im Austausch für die Macht, die
+> An der Seite von Boða stand Mirgal, dessen früherer Verrat seine ehemaligen
+> Vanir-Verbündeten bereits geschwächt hatte. Im Austausch für die Macht, die
 > Boða anbot, war Mirgal ihr Gefährte und der Architekt der völligen Zerstörung
 > der Verlorenen Lande geworden. Am blutigen Höhepunkt der Schlacht gesellten sich
 > Mirgals eigene Schöpfungen - ein wilder Wolf von unfassbarer Größe, eine sehnige

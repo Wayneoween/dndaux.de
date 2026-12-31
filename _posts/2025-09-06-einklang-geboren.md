@@ -7,7 +7,7 @@ categories: [stories]
 story: custom
 ---
 
-> Grimnir ist ein hartes Land. Im Norden liegen Inseln, bedeckt von Eis und Schnee und unaufhörlich von eisigen Winden gepeitscht, während im Süden Vulkane und zerklüftete Lavafelder das Land überziehen. Der Schlangensee windet sich zwischen diesen beiden rauen Extremen hindurch und umschlingt die inneren Kontinente sowie unzählige Inseln.
+> Grimnir ist ein hartes Land. Im Norden liegen Inseln, bedeckt von Eis und Schnee und unaufhörlich von eisigen Winden gepeitscht, während im Süden Vulkane und zerklüftete Lavafelder das Land überziehen. Die Schlangensee windet sich zwischen diesen beiden rauen Extremen hindurch und umschlingt die inneren Kontinente sowie unzählige Inseln.
 >
 > Grimnir wurde aus Mirgals Opfer erschaffen, und es heißt, die Schuld und die Qual des Zauberers über seinen Verrat und sein Versagen seien der Grund dafür, dass die Welt so unbändig aufgewühlt ist. Nach dem Exodus breiteten sich die zähen Neuankömmlinge aus, und die Vanir errichteten ihre Hauptfeste auf dem zentralen Kontinent, auf dem geheimnisvollen Gebirgszug, den sie Turnfjall nannten. Jahr um Jahr wachsen diese Berge höher, als wären sie entschlossen, den Himmel zu durchstoßen, aus Gründen, die nicht einmal die Götter kennen.
 >

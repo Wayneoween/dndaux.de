@@ -29,4 +29,4 @@ Am Eingang des Ortes saß eine alte Tieflingsfrau mit dem Namen Egill. Sie kauft
 
 Weiter im Ort berichtete der Hafenmeister Celorfin, dass Gulli und die Whar, wenige Tage nach dem Überfall am Turm, hier geankert hätten. Sie hätten Waffen gekauft, und seien davon gesegelt.
 
-Doch Rache – oder welcher Plan jeder unserer Helden auch immer verfolgt – konnte warten. Einen Abend im Methaus, dem „Auge des Sturms“, hatten sie sich verdient.
+Doch Rache – oder welcher Plan jeder unserer Helden auch immer verfolgte – konnte warten. Einen Abend im Methaus, dem „Auge des Sturms“, hatten sie sich verdient.

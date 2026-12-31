@@ -16,7 +16,7 @@ ihrem neuen Schiff, der „Grau“.
 
 Schon in der ersten Nacht wurden sie Opfer eines Überfalls. Krieger der Whar
 glitten lautlos auf kleinen Booten heran, witterten Beute im Schutz der
-Dunkelheit. Doch Rekja, die niemals schläft, warnte die Mannschaft, und Bjørn,
+Dunkelheit. Doch Rekja, die niemals schläft, warnte die Mannschaft, und Bjørn
 kannte auch im Angesicht des eigenen Klans keine Gnade.
 
 Nur einer der Feinde wurde verschont. Er berichtete, dass Gulli entschlossen
@@ -36,12 +36,12 @@ schwere Kette führte ins Wasser, bereit, die Durchfahrt zu versperren.
 
 Die „Grau“ wurde vor dem Engpass verankert. Kudrun erklomm behände den Fels, und
 Bjørn folgte ihr, weniger geschickt mit roher Kraft. Die Wächter des Turmes
-machten ihrem Namen wenig Ehre und sehr überrascht. Gegen das Versprechen von
+machten ihrem Namen wenig Ehre und waren sehr überrascht. Gegen das Versprechen von
 Beute erklärten sie sich bereit, die Kette zum Vorteil der Helden einzusetzen,
 einer kleinen Schar der „Grau“ eine vorteilhafte Position zu gewähren. Doch
 selbst wollten sie nicht eingreifen.
 
-So war die Falle gestellt — doch die Beute blieb aus. Tag und Tag war kein Mast
+So war die Falle gestellt — doch die Beute blieb aus. Tag um Tag war kein Mast
 in Sicht.
 
 Am nächsten Tage wurden flussaufwärts die kleinen Boote der Whar wieder

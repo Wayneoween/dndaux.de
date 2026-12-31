@@ -17,7 +17,7 @@ Die Quelle selbst im angrenzenden Raum war gefroren. Doch nachdem der Ring entfe
 
 Lange berieten die Helden, was nun zu tun sei. Von den Völv fehlte weiterhin jede Spur. Schließlich führten Siddhes Eingebung und Hrolfs Erinnerung zu zwei Entscheidungen.
 
-Ove warf den eisernen Kopf, der scheinbar Mirgal mit zugenähtem Mund zeigte, in die Quelle. Wider aller Erwartung trieb der schwere Kopf auf der Oberfläche. Das Wasser färbte sich rostrot, und vor den Augen aller verwandelte sich das Eisen in Fleisch und Blut. Als Bjørn den Kopf aus dem Wasser hob, war er warm. Doch er zeigte keine Regung. Die Lider blieben geschlossen, der Mund war immer noch zugenäht.
+Ove warf den eisernen Kopf, der scheinbar Mirgal mit zugenähtem Mund zeigte, in die Quelle. Wider alle Erwartung trieb der schwere Kopf auf der Oberfläche. Das Wasser färbte sich rostrot, und vor den Augen aller verwandelte sich das Eisen in Fleisch und Blut. Als Bjørn den Kopf aus dem Wasser hob, war er warm. Doch er zeigte keine Regung. Die Lider blieben geschlossen, der Mund war immer noch zugenäht.
 
 Dann stiegen die Helden selbst in den Brunnen. An seiner tiefsten Stelle verschwanden sie für einen Augenblick aus der Welt und empfingen Visionen, jede und jeder für sich allein.
 
@@ -27,7 +27,7 @@ Ove sah das Meer einer vergangenen Welt, seiner alten Heimat.
 
 Bjørn stand zwischen Hunderten schattenhafter Gestalten. Nur eine war klar zu erkennen: Olayra, die Skaldin, die ihn vor all den Jahren verflucht hatte. Er lief auf sie zu und flehte um ein Zeichen, wie sich der Fluch brechen ließe. Doch obwohl Olayra zu ihm sprach, war kein Laut zu hören.
 
-Kudrun sah den alten Cenric und einen jungen, trotzigen Mann, beide mit leuchtenden Runen auf der Brust. Dann wurde Cenric Kopf von einer silbernen Klinge abgetrennt. Ein Echo des Geschehens in Rockpike?
+Kudrun sah den alten Cenric und einen jungen, trotzigen Mann, beide mit leuchtenden Runen auf der Brust. Dann wurde Cenrics Kopf von einer silbernen Klinge abgetrennt. Ein Echo des Geschehens in Rockpike?
 
 So wurden ihnen Zeichen offenbart, die sich nur schwer deuten ließen. Und jene, von denen man Antworten erhofft hatte, die Ältesten der Völv, blieben weiterhin verschwunden. Wie sollte es nun weitergehen?
 

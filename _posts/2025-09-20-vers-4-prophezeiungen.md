@@ -11,7 +11,7 @@ session: 4
 categories: [verse]
 ---
 
-Das Methaus bot nicht nur Trank und Unterkunft, sondern auch eine Bühne, auf der Rekja und Kudrun den Ruhm der Helden mehrten. Zum Groll Tormunds, des örtlichen Erzählers, der die volle Aufmerksamkeit für sein Schattenspiel begehrte. Er erzählte die Geschichte von Mirgal, von dessen Unterwerfung unter Bo∂a und von dessen Tod, aus dem unsere Welt erst geboren ward.
+Das Methaus bot nicht nur Trank und Unterkunft, sondern auch eine Bühne, auf der Rekja und Kudrun den Ruhm der Helden mehrten. Zum Groll Tormunds, des örtlichen Erzählers, der die volle Aufmerksamkeit für sein Schattenspiel begehrte. Er erzählte die Geschichte von Mirgal, von dessen Unterwerfung unter Boða und von dessen Tod, aus dem unsere Welt erst geboren ward.
 
 Während Ove und Rekja die Werft aufsuchten, um nach einem Schiff zu fragen, hielt Bjørn seine Ohren offen. Es hieß, dass viele schon Gulli und den Whar zum Opfer gefallen seien, und ihr Leben oder wenigstens ihr Boot verloren hätten. Doch statt sich gegen Gulli zu verbünden, befehdeten sich die einflussreichsten Kapitäne Nirgendwos untereinander. Ihre Überfälle brachten nicht mehr die alte Beute, und der harte Winter hinterließ seine Spuren.
 
@@ -44,11 +44,11 @@ Als die Helden ihn nach dem untoten Aaron fragten, ward er ernst. Die Tore der U
 
 Im übrigen Teil der Stadt ward nur wenig offenbar:
 
-Ein Streit zwischen der Crew der Grau und des Vipernschiffs, bei dem böser Worte mit Leben und Blut gesühnt wurde.
+Ein Streit zwischen der Crew der Grau und des Vipernschiffs, bei dem böse Worte mit Leben und Blut gesühnt wurden.
 
-Eine Zeltstadt voller Flüchtlinge, mit Toki, aufgebracht und aufwieglerisch. Beowyln, die Jarlin von Nirgendwo verweigerte den Bau fester Hütten, aus Sorge um die schwindenden Holzvorräte.
+Eine Zeltstadt voller Flüchtlinge, mit Toki, aufgebracht und aufwieglerisch. Beowyln, die Jarlin von Nirgendwo, verweigerte den Bau fester Hütten, aus Sorge um die schwindenden Holzvorräte.
 
-Und schließlich ein Besuch bei dieser Jarl selbst, die mit den Waffen übte und den Helden wenig Hilfe bot.
+Und schließlich ein Besuch bei dieser Jarlin selbst, die mit den Waffen übte und den Helden wenig Hilfe bot.
 
 So blieb ungewiss, wie die Helden Nirgendwo verlassen sollten. Ein eigenes Schiff war zu teuer, und eines zu stehlen schien unklug. Doch das Fest, das am Abend stattfinden sollte, versprach vielleicht eine Gelegenheit.
 

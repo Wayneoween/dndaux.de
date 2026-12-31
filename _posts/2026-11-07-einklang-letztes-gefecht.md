@@ -19,7 +19,7 @@ story: Legends of the Lost Lands (Otis, Appendix L)
 >
 > Ein Racheschrei erhebt sich. Gunyarik der Halbling stürmt vor, in den Händen
 > ein gewaltiges Tor, dunkel vom Blut erschlagener Feinde. Er
-> schlägt zu, wieder und wieder, bis ihm des Biestes' Blut die Knie übersteigt.
+> schlägt zu, wieder und wieder, bis ihm des Biestes Blut die Knie übersteigt.
 > Doch den Schwefelriesen, der sich hinter ihm erhebt, sieht er nicht ...
 >
 > Dann fällt der Riese, Knie, Bein und Schädel gespalten von der Axt des

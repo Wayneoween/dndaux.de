@@ -13,7 +13,7 @@ categories: [verse]
 
 Ein opulenter Rahmen an einer der Wände umschloss einen Ring aus Abbildern von in Metall gegossenen Raben, gefertigt aus hellem und dunklem Erz. Rekja fühlte sich wie magisch angezogen. Doch war es ihr unmöglich, den Ring zu greifen.
 
-In einem Schlafgemach fanden die Helden einen verstörenden Anblick: Auf einem Bett lag eine schlafende Frau, tätowiert, mit zugenähtem Mund und zugenähten Lidern. Als sie erwachte, wollte sie schreien, doch kein Laut entwich ihr. Und im selben Augenblick schlugen alle Türen zu und ließen sich um keine Haaresbreit mehr bewegen.
+In einem Schlafgemach fanden die Helden einen verstörenden Anblick: Auf einem Bett lag eine schlafende Frau, tätowiert, mit zugenähtem Mund und zugenähten Lidern. Als sie erwachte, wollte sie schreien, doch kein Laut entwich ihr. Und im selben Augenblick schlugen alle Türen zu und ließen sich um keine Haaresbreite mehr bewegen.
 
 Ein Loch hinter einem Schrank führte durch einen engen Gang hinauf auf einen gewaltigen Dachboden. Und dort wartete die Herrin dieses Traumes: eine riesenhafte Frau in rotem Mantel mit strengem Blick. Sie hatte alle erwartet. Selbst Kudrun, die sich unsichtbar glaubte, konnte ihrem Blick nicht entgehen.
 
@@ -27,7 +27,7 @@ Da erfüllte Zorn die Matronin. Mit einer einzigen Kraftanstrengung zerriss sie 
 
 Und während Rekja und Kudrun bereits erwachten, vermochten Bjørn und Ove kraft ihres Willens noch einige Augenblicke im zerfallenden Traum zu verweilen. Und sie sahen, wie die Matronin durch eine große Tür auf einen Balkon trat. Dort, über die Landschaft blickend, der Hexenkönig.
 
-Eine Landschaft aus Hügeln und Eisenwälder, ein Fjord am Horizont. Später würden sie diesen Ort auf ihrer Karte wiederfinden und mit wachsendem Unbehagen erkennen, dass er nicht weit von den Dörfern des Hallharn-Klans lag.
+Eine Landschaft aus Hügeln und Eisenwäldern, ein Fjord am Horizont. Später würden sie diesen Ort auf ihrer Karte wiederfinden und mit wachsendem Unbehagen erkennen, dass er nicht weit von den Dörfern des Hallharn-Klans lag.
 
 Die Helden erwachten äußerst unsanft. Sie lagen, in Tücher gehüllt, am Heck ihres Schiffes. Es waren Tage vergangen.
 

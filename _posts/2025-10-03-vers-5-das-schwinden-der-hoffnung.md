@@ -13,18 +13,18 @@ categories: [verse]
 
 Und so suchten die Helden weiter nach einem Weg, ein Schiff Nirgendwos unter ihre Kontrolle zu bringen.
 
-Skuti, Kapitän der Grau, war ein Mann, dem das Glück schon lange abhandengekommen war. Seit dem Tod seiner Mutter bettelte selbst bei seiner eigenen Mannschaft um Silber.
+Skuti, Kapitän der Grau, war ein Mann, dem das Glück schon lange abhandengekommen war. Seit dem Tod seiner Mutter bettelte er selbst bei seiner eigenen Mannschaft um Silber.
 
 Über Hadd, den Kapitän der Ravenskip, munkelte man, er habe den vorigen Herrn des Schiffes eigenhändig erschlagen.
 
-Lurx, hatte sich den Unmut ihrer Viperncrew zugezogen, weil sie einen Außenposten verschonte — verblendet von einer Liebschaft.
+Lurx hatte sich den Unmut ihrer Viperncrew zugezogen, weil sie einen Außenposten verschonte — verblendet von einer Liebschaft.
 
 Und so begann das Fest von Nirgendwo: eine Prozession aus Feier und Flehen, Trunk und Gebet. Man bat die Götter, der Winter möge endlich enden, dass die Felder tauen und der Sommer wiederkehre.
 
 ![Prozession](/assets/images/posts/vers-5/prozession.webp)
 
 Doch während die Hoffnung in Nirgendwo noch glomm, merkten die Helden, dass sie in einem erloschen war:
-Skuti war müde. Sein Schiff wollte er nicht mehr führen. Und so ließ er einen Trinkwettstreit über die Zukunft der Grau entscheiden. Einen Wettstreit den Rekja für sich gewann.
+Skuti war müde. Sein Schiff wollte er nicht mehr führen. Und so ließ er einen Trinkwettstreit über die Zukunft der Grau entscheiden. Einen Wettstreit, den Rekja für sich gewann.
 
 Nur eine Bedingung gab es: Die Helden sollten seine Schulden eintreiben.
 

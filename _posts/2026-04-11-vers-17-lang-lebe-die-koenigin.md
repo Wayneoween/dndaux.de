@@ -23,9 +23,9 @@ Lärm von Plünderung und Grausamkeit kündigte das Eintreffen der Whar an, und 
 
 Auf dem Rückweg nahmen sie reichlich Proviant an sich, und Skuld trug die Last zweier Männer. Auch Lan, noch ohne Bewusstsein, wurde aus der Festung gebracht, auf dass sie nicht ein weiteres Opfer der Whar werde. Doch als sie erwachte und vom Fall ihres Königs und ihres Klans erfuhr, kehrte sie umgehend um, getrieben von Rache oder Hoffnung auf Erlösung.
 
-Der Weg zurück zum Schiff war beschwerlich. Nur einmal wurden sie aufgehalten, als sie auf die gewaltigen Spuren eines Hügelriesen stießen. Bald darauf, ungenügend versteckt in einem kleinen Wäldchen fanden sie ihn selbst: Grohk war sein Name. Groß war er von Gestalt, doch nicht feindseligem von Gemüt. Rekja gab ihm ihre ungenutzten Rationen, und er dankte es ihr freigiebig. Nahrung werde im Norden immer knapper, da die Kälte weiter wachse, und so sei er ausgezogen.
+Der Weg zurück zum Schiff war beschwerlich. Nur einmal wurden sie aufgehalten, als sie auf die gewaltigen Spuren eines Hügelriesen stießen. Bald darauf, ungenügend versteckt in einem kleinen Wäldchen, fanden sie ihn selbst: Grohk war sein Name. Groß war er von Gestalt, doch nicht feindselig von Gemüt. Rekja gab ihm ihre ungenutzten Rationen, und er dankte es ihr freigiebig. Nahrung werde im Norden immer knapper, da die Kälte weiter wachse, und so sei er ausgezogen.
 
-Am Schiff wurden sie von der verbliebenen Mannschaft empfangen. Vor allem Siddhe hatte ihrer Rückkehr sehnlich erwartet. Nachdem Kudrun nun ihre Rache genommen, Ove seine Walküre gerettet, und Bjørn sich mit seiner Herrin versöhnt hatte, war die Zeit gekommen weiterzuziehen — hin zum Brunnen der Weisheit und zu den Völv, in der Hoffnung auf Antworten.
+Am Schiff wurden sie von der verbliebenen Mannschaft empfangen. Vor allem Siddhe hatte ihre Rückkehr sehnlich erwartet. Nachdem Kudrun nun ihre Rache genommen, Ove seine Walküre gerettet, und Bjørn sich mit seiner Herrin versöhnt hatte, war die Zeit gekommen weiterzuziehen — hin zum Brunnen der Weisheit und zu den Völv, in der Hoffnung auf Antworten.
 
 Doch noch vor ihrer Ankunft zeigten sich düstere Zeichen. Das Packeis lag dichter denn je und wurde von der Schlangensee weit nach Süden gedrängt. Die Anlegestelle war verwüstet, und die wenigen verbliebenen Schiffe lagen auf den Strand gezogen, fern vom erdrückenden Eis.
 

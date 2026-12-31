@@ -29,7 +29,7 @@ Und so machten sie sich daran, mehr über die Verfasstheit der einzelnen Klans z
 
 Mutter Guhnbarg, Jarlin der Hallharn und gegenwärtige Alljarl, glaubte, dass nur jene, die in ehrenhaftem Kampf gefallen seien, im letzten Gefecht von Ragnarök siegen könnten. Daher wollte sie einen Wettstreit ausrichten: Kämpfe auf den Tod. Dass die Helden eine Teilnahme verweigerten, gewann ihnen bei ihr wenig Sympathien.
 
-Nachdem Guhnbarg selbst nicht erneut gewählt werden könne, würde sie die Jarlin der Twar unterstützen. Oder notfalls die Lutan.
+Nachdem Guhnbarg selbst nicht erneut gewählt werden könne, würde sie die Jarlin der Tvar unterstützen. Oder notfalls die Lutan.
 
 In einem Methaus wurden weitere Spannungen innerhalb der Drifthall offenbar. Nar, ein gewaltiger Krieger der Knattle, schimpfte über seinen Jarl Hroarr Langspeer, einen Außenseiter, der einst den rechtmäßigen Jarl des Klans – Nars Vater – erschlagen hatte. Oda, Jarlin der verbliebenen Örn, wollte eine Petition einbringen, um Gerechtigkeit für die Verbrechen der Lutan zu fordern. Zugleich hoffte sie, Lynn, die Ewige Ziege, für einen gewaltigen Goldschatz erwerben zu können, so schlecht stand es um die Nahrungsvorräte ihres Volkes.
 
@@ -37,4 +37,4 @@ Die Tvar wurden von ihrer Jarlin Berghild geführt. Ihr Zwillingsbruder war an e
 
 Berghild glaubte, dass die Aufgabe eines Alljarls darin bestehe, die Klans im gemeinsamen Kampf gegen Ragnarök zu einen. Doch sie wisse nicht, ob sie selbst für das Amt zur Verfügung stünde, solange die Klans so tief zerstritten seien.
 
-Schließlich war da noch Hjordis, die hühnenhafte Jarlin der Risa, des Klans der Tallfolk, den größte Außenseitern der Drifthall. Sie sympathisierte mit den Hallharn und sehnte sich nach dem heldenhaften Tod im letzten Kampf von Ragnarök. Doch ihre größere Sorge galt dem Verbleib des Rests ihrer Flotte. Als die Helden versprachen, bei der Suche zu helfen, stellte sie ihnen Odur zur Seite, einen blauhäutigen, bei den Risa verachteten, Kämpfer.
+Schließlich war da noch Hjordis, die hünenhafte Jarlin der Risa, des Klans der Tallfolk, den größten Außenseitern der Drifthall. Sie sympathisierte mit den Hallharn und sehnte sich nach dem heldenhaften Tod im letzten Kampf von Ragnarök. Doch ihre größere Sorge galt dem Verbleib des Rests ihrer Flotte. Als die Helden versprachen, bei der Suche zu helfen, stellte sie ihnen Odur zur Seite, einen blauhäutigen, bei den Risa verachteten, Kämpfer.

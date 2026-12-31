@@ -11,7 +11,7 @@ categories: [verse]
 session: 1
 ---
 
-Und so begab es sich, dass sich die Wege unserer Helden zum ersten Mal auf der Expedition zur Insel in der Schlangensee kreuzten. Der harsche Winter währte schon viele Jahre, und in den Klans machte sich zunehmend Verzweiflung breit. Man flüsterte von Ragnarök. Und soo sandten die Völv eine Expedition aus, einen Turm zu finden, den sie in ihren Visionen gesehen hatten, das Schicksal noch einmal zu wenden.
+Und so begab es sich, dass sich die Wege unserer Helden zum ersten Mal auf der Expedition zur Insel in der Schlangensee kreuzten. Der harsche Winter währte schon seit mehr als drei Jahren, und in den Klans machte sich zunehmend Verzweiflung breit. Man flüsterte von Ragnarök. Und so sandten die Völv eine Expedition aus, einen Turm zu finden, den sie in ihren Visionen gesehen hatten, das Schicksal noch einmal zu wenden.
 
 Angeführt wurde die Expedition von Hrolf, dem größten Krieger seiner Zeit. An seiner Seite seine Schwester Rekja, die ihn leiten und die Geschehnisse dokumentieren sollte. Und Kudrun, eine Grim mit grünblauer Haut und scharlachrotem Haar, begabt mit der Macht über Wasser und Tang.
 
@@ -35,6 +35,6 @@ Ein verängstigtes Mädchen, das offenbar vom Regenbogenspeer frisch nach Grimni
 
 Und sie fanden Schwärme von Ratten – eher Imitationen von Ratten – aus Stofffetzen, Knochenattrappen und rohem Willen, die unsere Helden hungrig attackierten. Aber Stoff brennt, und die Helden besaßen Feuer und Öl.
 
-Uns sie fanden einen seltsamen, mit Fallen geschützten Mechanismus. Drei Edelsteine, im Keller verstreut, riefen eine Treppe, zurück nach oben.
+Und sie fanden einen seltsamen, mit Fallen geschützten Mechanismus. Drei Edelsteine, im Keller verstreut, riefen eine Treppe, zurück nach oben.
 
 Und dort das erstaunlichste Objekt in diesem Turm, in dem nichts Sinn zu ergeben schien: eine Miniaturwelt unter Glas. Und als Ove und Bjørn den Mechanismus betätigten, sahen sie in Zeitraffer das Schicksal jener Welt: Asche, Lava, kochende Meere, Untergang. Ragnarök.

@@ -11,15 +11,15 @@ session: 6
 categories: [verse]
 ---
 
-Die restlichen Schulden konnten eingetrieben werden, ohne dass weiteres Blut zu vergießen.
+Die restlichen Schulden konnten eingetrieben werden, ohne weiteres Blut zu vergießen.
 
 Beowyln, die Jarlin von Nirgendwo, lud die Helden an ihre Tafel, als Eigner eines Schiffes und in der Rangordnung der Stadt aufgestiegen. Sie war nicht erfreut, ihr Gold zu verlieren, aber erleichtert, dass Skuti seine Laufbahn beendete, bevor sie ein gewaltsames Ende finden würde.
 
-Den Schiffsbauern schmerzte der Verlust ihres Goldes doppelt, nachdem ihnen auch noch der einzig potentieller Käufer ihres nächsten Boots abhanden gekommen war.
+Den Schiffsbauern schmerzte der Verlust ihres Goldes doppelt, nachdem ihnen auch noch der einzige potentielle Käufer ihres nächsten Boots abhanden gekommen war.
 
 Nur Tokis Schulden übernahmen die Helden selbst, denn es schien ihnen unrecht, den Flüchtlingen auch noch das Wenige zu nehmen, das ihnen geblieben war.
 
-Schwieriger als gedacht erwies es sich, Skuti seinen Anteil überhaupt zu übergeben. Man sagte, er sei in der Höf∂inghalle, dem geheimen Versammlungsort der Kapitäne von Nirgendwo. Erst Zelan, die Wirtin, verriet den Weg und das Wort, das den Eintritt gewährte.
+Schwieriger als gedacht erwies es sich, Skuti seinen Anteil überhaupt zu übergeben. Man sagte, er sei in der Höfðinghalle, dem geheimen Versammlungsort der Kapitäne von Nirgendwo. Erst Zelan, die Wirtin, verriet den Weg und das Wort, das den Eintritt gewährte.
 
 Dort fanden sie Skuti, trinkend mit Hrolf und Hadd. In dieser Halle, fern der öffentlichen Fehden zwischen den Schiffsbesatzungen, konnte man als Gleiche sprechen und alte Zwiste ruhen lassen.
 
@@ -32,8 +32,8 @@ Also zogen die Helden zur Zeltstadt, um mit Toki zu sprechen. Sie hatten keinen 
 
 Und so endete der Tag, und der Aufenthalt in Nirgendwo näherte sich seinem Ende.
 
-Im Morgengrauen, nach Besuch des Tempels sprach Bjørn noch einmal mit der Jarlin. Warum, fragte er, könne sie den Flüchtlingen ihren Wunsch nach fester Unterkunft gewähren?
-Die frustrierte Zeltstadt sei ein Pulverfass, und die Schiffsbauer hätten Holz für viele Hütten, und nicht mal keinen Käufer für ihr aktuelles Boot.
+Im Morgengrauen, nach Besuch des Tempels, sprach Bjørn noch einmal mit der Jarlin. Warum, fragte er, könne sie den Flüchtlingen ihren Wunsch nach fester Unterkunft nicht gewähren?
+Die frustrierte Zeltstadt sei ein Pulverfass, und die Schiffsbauer hätten Holz für viele Hütten, und nicht mal einen Käufer für ihr aktuelles Boot.
 
 Da willigte Beowyln ein — und so verloren die Flüchtlinge an diesem Tag ihre Anführerin, aber gewannen, was sie lange ersehnt hatten: Holz, Arbeit, und einen Funken Hoffnung auf Zukunft.
 

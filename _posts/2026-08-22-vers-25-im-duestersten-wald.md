@@ -13,15 +13,15 @@ categories: [verse]
 
 Auf Geheiß des Ratatoskr stürzten sich ganze Schwärme von Eichhörnchen auf Rekja und sie überlebte nur um Haaresbreite einem Hagel aus Nüssen und Steinen. Als es den Helden endlich gelang, die kleinen Kreaturen unschädlich zu machen, floh der Ratatoskr ins Gebälk des Dachstuhls und beschwor einen dichten magischen Nebel, der allen die Sicht nahm.
 
-Die schwere Tür zum Balkon öffnete sich, durch den Nebel kaum zu erkennen. Eine massive Gestalt in schwerer Rüstung betrat den Raum, Holzbalken ächtzen unter seinem Gewicht: der Hexenkönig.
+Die schwere Tür zum Balkon öffnete sich, durch den Nebel kaum zu erkennen. Eine massive Gestalt in schwerer Rüstung betrat den Raum, Holzbalken ächzten unter ihrem Gewicht: der Hexenkönig.
 
 Im Schild an seinem linken Arm prangte eine grässliche Fratze. Jene der Helden, die es wagten, ihn anzugreifen, mussten sich glücklich schätzen, nicht ihren Arm zu verlieren, denn die Fratze schnappte nach allem, was ihr zu nahe kam.
 
-Er schein auf der Suche nach etwas, oder jemandem zu sein. Unklar ob er fündig wurde wechselte er einzig mit Kudrun wenige Worte. Sie sprach ihn an, und er antwortete: „Der Winter geht an unserer Leine. Die Rindenlosen sind fast mürbe gefroren. Komm in den Hain, an seiner Wurzel ist dein Platz!“
+Er schien auf der Suche nach etwas oder jemandem zu sein. Ob er fündig wurde, blieb unklar. Er wechselte einzig mit Kudrun wenige Worte. Sie sprach ihn an, und er antwortete: „Der Winter geht an unserer Leine. Die Rindenlosen sind fast mürbe gefroren. Komm in den Hain, an seiner Wurzel ist dein Platz!“
 
-Dann verschwand er so plötzlich wie er gekommen war, und mit ihm auch der Ratatoskr. Die Schickalsträger, die sich auf einem Balkon im Hexenschrein wiederfanden, sahen nur wir er direkt in einem mächtigen Eisenholbaum verschwand. Das riesige Eichhörnchen floh über die Äste, konnte aber durch Kudruns Zauber tief im Wald zu Fall gebracht werden.
+Dann verschwand er so plötzlich wie er gekommen war, und mit ihm auch der Ratatoskr. Die Schicksalsträger, die sich auf einem Balkon im Hexenschrein wiederfanden, sahen nur, wie er direkt in einem mächtigen Eisenholzbaum verschwand. Das riesige Eichhörnchen floh über die Äste, konnte aber durch Kudruns Zauber tief im Wald zu Fall gebracht werden.
 
-Obwohl es eigentlich Mittagszeit sein sollte, war hier draußen ewige Nacht. Ein großes Tal, dicht bewaldet, lag vor ihnen, und ein Treppe führte hinab in den finsteren Wald.
+Obwohl es eigentlich Mittagszeit sein sollte, war hier draußen ewige Nacht. Ein großes Tal, dicht bewaldet, lag vor ihnen, und eine Treppe führte hinab in den finsteren Wald.
 
 ![Dichter Wald](/assets/images/posts/vers-25/wald.webp)
 
@@ -31,9 +31,9 @@ Schließlich erreichten sie einen steilen Hügel, auf dessen Höhe sich ein weit
 
 Der Aufstieg wurde durch Schwärme unnatürlicher Käfer, scheinbar auch aus Eisenholz, erschwert. Kudrun schwebte nach oben um ein Seil in den Wipfeln zu befestigen. Doch die Käfer setzten allen anderen beim Klettern schwer zu.
 
-Die Helden fanden sich einem Labyrinth von hölzernen Pfaden und Plattformen wieder, während über ihen ein unheimlicher, lautloser Sturm tobte.
+Die Helden fanden sich in einem Labyrinth von hölzernen Pfaden und Plattformen wieder, während über ihnen ein unheimlicher, lautloser Sturm tobte.
 
-Auf der nächsten größeren Plattform entbrannte ein Kampf gegen zwei der Eisenholzhexen und einer wolfsartigen Gestalt mit leuchtend gelb-blauen Augen und Tentakeln auf dem Rücken. Hier sollte sich leider herausstellen, dass Kudruns neues Kleid mit einem Fluch belegt war, der den Hexen erlaubte, kurzzeitige Kontrolle über sie zu erlangen. Trotzdem gingen die Schicksalsträger auch aus diesem Kampf letztendlich als Sieger hervor.
+Auf der nächsten größeren Plattform entbrannte ein Kampf gegen zwei der Eisenholzhexen und eine wolfsartige Gestalt mit leuchtend gelb-blauen Augen und Tentakeln auf dem Rücken. Hier sollte sich leider herausstellen, dass Kudruns neues Kleid mit einem Fluch belegt war, der den Hexen erlaubte, kurzzeitige Kontrolle über sie zu erlangen. Trotzdem gingen die Schicksalsträger auch aus diesem Kampf letztendlich als Sieger hervor.
 
 ![Wolf?](/assets/images/posts/vers-25/wolf.webp)
 

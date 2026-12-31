@@ -8,7 +8,7 @@ categories: [stories]
 story: The Banners of Fallegur
 ---
 
-> Jeder Klan, der die Wellen des Schlangensees durchpflügt, führt sein eigenes Banner – ein wehender Stolz aus Stoff und Farbe, der Ruhm, Blutlinie und Schicksal verkündet. Diese Banner sind mehr als bloße Symbole; sie sind die Seele eines Klans, gewebt aus den Taten ihrer Ahnen, getränkt mit dem Ruhm ihrer gefallenen Krieger und oftmals gesegnet von den Völv.
+> Jeder Klan, der die Wellen der Schlangensee durchpflügt, führt sein eigenes Banner – ein wehender Stolz aus Stoff und Farbe, der Ruhm, Blutlinie und Schicksal verkündet. Diese Banner sind mehr als bloße Symbole; sie sind die Seele eines Klans, gewebt aus den Taten ihrer Ahnen, getränkt mit dem Ruhm ihrer gefallenen Krieger und oftmals gesegnet von den Völv.
 >
 > Wenn ein Klan zur See fährt, fliegt sein Banner – hoch aufgezogen am Mast des Langschiffs. Freund und Feind erkennen diese flatternden Symbole von weitem: die purpurne Eule der Hallharn auf elfenbeinfarbenen Bannern, der goldene Schafbock der Tvar, der hellblaue Wal der Knattle, der rote Greifvogel der Örn im Flug, der blaue Vielfraß der Lutan auf schwarzem Grund, der Höhlenbär der Risa.
 >

@@ -17,9 +17,9 @@ Aus den Spinnennetzen über ihnen kletterten zwei skorpiongleiche Spinnentiere h
 
 Auf dem Tisch in der Mitte des Raumes fanden Rekja und Bjørn drei Landkarten:
 
-Eine von Grimnir, gespickt mit unzähligen Eisennägeln, teils mit roten Bändern verziert. Sie zeigte, so vermuteten die Helden, die Aufenthaltsorte von Hexen und heimlicher Eisenholzthralls. Jeder Klan schien befallen.
+Eine von Grimnir, gespickt mit unzähligen Eisennägeln, teils mit roten Bändern verziert. Sie zeigte, so vermuteten die Helden, die Aufenthaltsorte von Hexen und heimlichen Eisenholzthralls. Jeder Klan schien befallen.
 
-Eine Karte, die vom Hexenkönig im Streit mit der Matronin zerknüllt worden war, zeigte die Umgebung von Skeio, einer wichtigen Tvar Siedlung im Norden der Insel und der Heimat der Tvar, Giladdon, im Süden.
+Eine Karte, die vom Hexenkönig im Streit mit der Matronin zerknüllt worden war, zeigte die Umgebung von Skeio, einer wichtigen Tvar-Siedlung im Norden der Insel und der Heimat der Tvar, Giladdon, im Süden.
 
 Und eine scheinbar provisorische Karte aus bräunlichem Schilf zeigte eine unbekannte Welt, scheinbar aus Lava.
 
@@ -29,21 +29,21 @@ Der Gnom namens Rud blieb nach seiner Befreiung misstrauisch und wenig freundlic
 
 In den folgenden Tagen, nachdem die Schicksalsträger ihn mit sich genommen und notdürftig versorgt hatten, fasste er langsam etwas Vertrauen und begann ein wenig zu berichten. Auch er war offenbar durch die Kraft des Regenbogenspeers nach Grimnir gebracht worden. Seine Welt sei bereits von den Jötunn vernichtet worden. Die Überlebenden kreuzten seitdem auf Schiffen die Lavasee und flohen vor den Jötunn.
 
-Des Weiteren fanden Kudrun und Ove in der Höhle zahlreiche Edelsteine und Gold, offenbar den Schatz des Königs, und dazu ein seltsames Gemälde, dass laut eigener Aussage aus Ruds Welt stammte. Es zeigte drei Gestalten: die Matronin, Mirgal und eine junge Frau Anfang zwanzig. Letztere sah Siddhe verblüffend ähnlich.
+Des Weiteren fanden Kudrun und Ove in der Höhle zahlreiche Edelsteine und Gold, offenbar den Schatz des Königs, und dazu ein seltsames Gemälde, das laut eigener Aussage aus Ruds Welt stammte. Es zeigte drei Gestalten: die Matronin, Mirgal und eine junge Frau Anfang zwanzig. Letztere sah Siddhe verblüffend ähnlich.
 
-Derweil versuchte der Hexenkönig zurückzukehren und die Karten an sich zu nehmen die er zurückgelassen hatte. Doch Bjørn, der eigentlich kaum noch aufrecht stehen konnte, konnte ihm einige tiefe Wunden zufügen, und so verschwand er erneut in einem Eisenholzbaum.
+Derweil versuchte der Hexenkönig zurückzukehren und die Karten an sich zu nehmen, die er zurückgelassen hatte. Doch Bjørn, der eigentlich kaum noch aufrecht stehen konnte, konnte ihm einige tiefe Wunden zufügen, und so verschwand er erneut in einem Eisenholzbaum.
 
-Es war höchste Zeit, diesen verhexten Wald zu verlassen. Kudrun, nun scheinbar eins mit dem Wald, konnte die Gruppe durch einen der Bäume in die Nähe der Grau teleportieren. Es roch dort aber nach Rauch, und so erkundeten Ove und Kudrun zuerst die Lage, während die anderen, noch immer schwer verwundet, mit Rut zurückblieben.
+Es war höchste Zeit, diesen verhexten Wald zu verlassen. Kudrun, nun scheinbar eins mit dem Wald, konnte die Gruppe durch einen der Bäume in die Nähe der Grau teleportieren. Es roch dort aber nach Rauch, und so erkundeten Ove und Kudrun zuerst die Lage, während die anderen, noch immer schwer verwundet, mit Rud zurückblieben.
 
 Die Grau lag an Land, den Bug nach oben. Ove und Kudrun schlichen sich näher und fanden die Crew verängstigt im Schutz des Schiffs verborgen. Sie berichteten von einem Drachen, unfassbar groß. Doch Ove, von einer scheinbar selbstmörderischen Neugier getrieben, ließ sich den Weg weisen und erklomm einen Hügel. Viel zu spät erkannte er, im Mondlicht zwischen den Schneewehen verborgen, die tatsächliche Gestalt eines gewaltigen weißen Wyrms.
 
-Der Wyrm erspähte ihn, und sein eiskalter Atem fegte Ove beinahe von den Füßen. Doch wich er keinen Fußbreit zurück. Der Wyrm breitete seine Schwingen zu voller Größe aus, majestätisch und furchteinflößend. Aber Ove hield stand, und aus irgendeinem Grund schien der Drach den kleinen Mönch nicht für eine gute Mahlzeit zu halten. Und so erhob er sich in den Himmel und flog davon.
+Der Wyrm erspähte ihn, und sein eiskalter Atem fegte Ove beinahe von den Füßen. Doch wich er keinen Fußbreit zurück. Der Wyrm breitete seine Schwingen zu voller Größe aus, majestätisch und furchteinflößend. Aber Ove hield stand, und aus irgendeinem Grund schien der Drache den kleinen Mönch nicht für eine gute Mahlzeit zu halten. Und so erhob er sich in den Himmel und flog davon.
 
 ![tollkühn](/assets/images/posts/vers-27/tollkuehn.webp)
 
 Die Rückfahrt nach Drifthall verlief, bis auf eine Vision eines belagerten Hafens und Festung von Rekja in einer Nacht, ereignislos. Auf Drifthall wurden die Schicksalsträger von den Klans euphorisch empfangen, hatten sie die Bedrohung durch die Hexen, wenn nicht beseitigt, doch mindestens stark reduziert. Die Völv riefen die Helden in ihr Hjemskip, die weiteren Pläne zu besprechen.
 
-Fyrkat, Leibwache der Völv, erinnerte sich an Korrespondenz aus Skeio, dem Ort den die zerknüllte Karte abbildete. Sie holte eine Reihe von Briefen von einer bekannten, Ranveik, scheinbar belanglos, die sich aber teilweise fast bis aufs Wort identisch wiederholten. Niemand verstand, was es mit ihnen auf sich hatte.
+Fyrkat, Leibwache der Völv, erinnerte sich an Korrespondenz aus Skeio, dem Ort, den die zerknüllte Karte abbildete. Sie holte eine Reihe von Briefen von einer Bekannten, Ranveig, scheinbar belanglos, die sich aber teilweise fast bis aufs Wort identisch wiederholten. Niemand verstand, was es mit ihnen auf sich hatte.
 
 Außer Ove.
 

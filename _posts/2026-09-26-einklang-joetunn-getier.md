@@ -18,7 +18,7 @@ story: Luta über die Forest Strider (Zitat Appendix E)
 > Sie bauen Netze, um schnell fliehen zu können. Fingerdicke Stränge von Krone zu Krone.
 >
 > Der Rest geht schnell. Sie spucken Netze aus der Höhe, um euch festzuhalten. Dann ein Sprung, dann der Stachel.
-> Das Gift braucht keine Minute, um aus einem gesunden Krieger etwas zu machen, das sich nur noch als Brei zu bezeichnen lässt.
+> Das Gift braucht keine Minute, um aus einem gesunden Krieger etwas zu machen, das sich nur noch als Brei bezeichnen lässt.
 > Sie tragen ihre Beute tief in ihr Netz, ehe sie zu fressen beginnen...
 >
 > Lauft nicht. Sie sind zu schnell, zu hungrig, um euer Fleisch verderben zu lassen. Darum gibt es auch so wenige, die von ihnen verlässlich erzählen können.
