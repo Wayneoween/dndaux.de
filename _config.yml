@@ -15,7 +15,7 @@ author: The Lorekeeper
 github_username: wayneoween
 
 # Theme Settings
-remote_theme: sylhare/Type-on-Strap
+remote_theme: sylhare/Type-on-Strap@a9b276106ef430ee9a1011b1cb8ecc72acbdf717
 color_theme: auto
 header_text: Abenteuer in kalten Gewässern
 header_feature_image: assets/images/header.jpg
