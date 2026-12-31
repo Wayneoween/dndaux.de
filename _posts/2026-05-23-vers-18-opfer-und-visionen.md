@@ -35,12 +35,12 @@ Nach rascher Durchsuchung der übrigen Räume — bei der Rekja einen halben Fin
 
 Überall fanden sich Spuren großer Gestalten. Und tatsächlich stießen die Helden auf ein paar hungrige Hügelriesen, die einige Tusser über einem Feuer zubereiten wollten. Weder gelang es, unbemerkt vorbeizuschleichen, noch führte der Versuch einer friedlichen Unterhaltung zum Ziel. So blieb nur die Flucht nach vorn, wo der Tunnel eng genug wurde, dass die Riesen nicht länger folgen konnten.
 
-Doch am Fuß einer glatten Rampe wartete ein weiterer Riese, groß und frostig, begleitet von zwei gezähmten Eisbären. In dieser engen Kammer gab es kein Entkommen mehr, und so mussten sich die Helden dem Kampf stellen.
+Doch am Fuß einer glatten Rampe wartete eine Riesin, groß und frostig, begleitet von zwei gezähmten Eisbären. In dieser engen Kammer gab es kein Entkommen mehr, und so mussten sich die Helden dem Kampf stellen.
 
 Ove, ob Vanir oder nicht, wurde von mehreren gewaltigen Schlägen beinahe erschlagen. Nur eine Kuppel aus Wurzeln und Tang bewahrte ihn dank Kudrun vor dem Tod.
 
-In seinen letzten Augenblicken suchte der Riese Hlammi noch das Gespräch. Er gestand, dass sie die Völv überfallen und das Ritual unterbrochen hatten. Doch Bjørn, der als Einziger die Sprache der Riesen verstand, zeigte keine Gnade und spaltete den riesigen Schädel.
+In ihren letzten Augenblicken suchte die Riesin Hlammi noch das Gespräch. Sie gestand, dass sie die Völv überfallen und das Ritual unterbrochen hatten. Doch Bjørn, der als Einziger die Sprache der Riesen verstand, zeigte keine Gnade und spaltete den riesigen Schädel.
 
-Hinter dem gefallenen Riesen fiel blaues Licht aus einer Höhle. Der Brunnen der Weisheit.
+Hinter der gefallenen Riesin fiel blaues Licht aus einer Höhle. Der Brunnen der Weisheit.
 
 ![Brunnen der Weisheit](/assets/images/posts/vers-18/well.png)

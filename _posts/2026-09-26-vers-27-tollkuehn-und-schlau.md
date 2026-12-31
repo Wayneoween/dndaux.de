@@ -19,7 +19,7 @@ Auf dem Tisch in der Mitte des Raumes fanden Rekja und Bjørn drei Landkarten:
 
 Eine von Grimnir, gespickt mit unzähligen Eisennägeln, teils mit roten Bändern verziert. Sie zeigte, so vermuteten die Helden, die Aufenthaltsorte von Hexen und heimlichen Eisenholzthralls. Jeder Klan schien befallen.
 
-Eine Karte, die vom Hexenkönig im Streit mit der Matronin zerknüllt worden war, zeigte die Umgebung von Skeio, einer wichtigen Tvar-Siedlung im Norden der Insel und der Heimat der Tvar, Giladdon, im Süden.
+Eine Karte, die vom Hexenkönig im Streit mit der Matrone zerknüllt worden war, zeigte die Umgebung von Skeio, einer wichtigen Tvar-Siedlung im Norden der Insel und der Heimat der Tvar, Giladdon, im Süden.
 
 Und eine scheinbar provisorische Karte aus bräunlichem Schilf zeigte eine unbekannte Welt, scheinbar aus Lava.
 
@@ -29,7 +29,7 @@ Der Gnom namens Rud blieb nach seiner Befreiung misstrauisch und wenig freundlic
 
 In den folgenden Tagen, nachdem die Schicksalsträger ihn mit sich genommen und notdürftig versorgt hatten, fasste er langsam etwas Vertrauen und begann ein wenig zu berichten. Auch er war offenbar durch die Kraft des Regenbogenspeers nach Grimnir gebracht worden. Seine Welt sei bereits von den Jötunn vernichtet worden. Die Überlebenden kreuzten seitdem auf Schiffen die Lavasee und flohen vor den Jötunn.
 
-Des Weiteren fanden Kudrun und Ove in der Höhle zahlreiche Edelsteine und Gold, offenbar den Schatz des Königs, und dazu ein seltsames Gemälde, das laut eigener Aussage aus Ruds Welt stammte. Es zeigte drei Gestalten: die Matronin, Mirgal und eine junge Frau Anfang zwanzig. Letztere sah Siddhe verblüffend ähnlich.
+Des Weiteren fanden Kudrun und Ove in der Höhle zahlreiche Edelsteine und Gold, offenbar den Schatz des Königs, und dazu ein seltsames Gemälde, das laut eigener Aussage aus Ruds Welt stammte. Es zeigte drei Gestalten: die Matrone, Mirgal und eine junge Frau Anfang zwanzig. Letztere sah Siddhe verblüffend ähnlich.
 
 Derweil versuchte der Hexenkönig zurückzukehren und die Karten an sich zu nehmen, die er zurückgelassen hatte. Doch Bjørn, der eigentlich kaum noch aufrecht stehen konnte, konnte ihm einige tiefe Wunden zufügen, und so verschwand er erneut in einem Eisenholzbaum.
 

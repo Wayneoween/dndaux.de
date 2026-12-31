@@ -33,9 +33,9 @@ Auf der höchsten der Plattformen oben in den Wipfeln der Bäume fanden sie ein 
 
 Der Wald, so sagte sie, sei nicht auf der Seite der Hexen. Erst das Ritual hätte ihn unterjocht. Die Huldra, sie seien Kreaturen und Hüter des Eisenwaldes und betrachteten die Rotgewandeten mit Argwohn. Sie boten einen Eid der gegenseitigen Hilfe an, den die Helden annahmen. Zwar würden sie den Schicksalsträgern nicht sofort helfen, wenn diese sich dem König entgegenstellten. Aber ebenso wenig würden sie ihm helfen, und auch der Wald selbst sei nun, dank des unterbrochenen Rituals, wieder neutral.
 
-Ermutigt kehrten die Helden um. Der Wald verriet Kudrun nun, wo sich der Hexenkönig befand, und so wurde er auch bald gefunden. Er war mitten im Gespräch mit zwei Hexen und einer riesigen schattenhaften Gestalt, die die Züge der Matronin trug.
+Ermutigt kehrten die Helden um. Der Wald verriet Kudrun nun, wo sich der Hexenkönig befand, und so wurde er auch bald gefunden. Er war mitten im Gespräch mit zwei Hexen und einer riesigen schattenhaften Gestalt, die die Züge der Matrone trug.
 
-Noch im Verborgenen lauschten die Schicksalsträger, und so wurde endlich die Wahrheit offenbar: Die Matronin selbst war eine Jötunn. Sie war niemand anderes als Boða selbst.
+Noch im Verborgenen lauschten die Schicksalsträger, und so wurde endlich die Wahrheit offenbar: Die Matrone selbst war eine Jötunn. Sie war niemand anderes als Boða selbst.
 
 Aber da ertönte über ihnen ein lautes Kreischen. Der Ratatoskr.
 

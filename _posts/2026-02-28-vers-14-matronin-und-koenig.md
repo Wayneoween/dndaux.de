@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Vers 14: Matronin und König"
+title: "Vers 14: Matrone und König"
 date: 2026-02-28 19:00:00 +0200
 thumbnail: '/assets/images/posts/vers-14/matronin.webp'
 feature-img:  '/assets/images/posts/vers-14/matronin.webp'
@@ -17,15 +17,15 @@ In einem Schlafgemach fanden die Helden einen verstörenden Anblick: Auf einem B
 
 Ein Loch hinter einem Schrank führte durch einen engen Gang hinauf auf einen gewaltigen Dachboden. Und dort wartete die Herrin dieses Traumes: eine riesenhafte Frau in rotem Mantel mit strengem Blick. Sie hatte alle erwartet. Selbst Kudrun, die sich unsichtbar glaubte, konnte ihrem Blick nicht entgehen.
 
-![Die Matronin](/assets/images/posts/vers-14/matronin.webp)
+![Die Matrone](/assets/images/posts/vers-14/matronin.webp)
 
-„Ihr seid bei mir. Ihr seid gezeichnet. Ich kenne eure Runen.“ So sprach sie mit der Gewissheit einer, die glaubt, dass alles nach ihrem Plan geschehen sei. Denn sie war die Matronin, engste Vertraute des Hexenkönigs, den Rekja einst in eben diesem Turm erspäht hatte.
+„Ihr seid bei mir. Ihr seid gezeichnet. Ich kenne eure Runen.“ So sprach sie mit der Gewissheit einer, die glaubt, dass alles nach ihrem Plan geschehen sei. Denn sie war die Matrone, engste Vertraute des Hexenkönigs, den Rekja einst in eben diesem Turm erspäht hatte.
 
 Aber mit einem hatte sie nicht gerechnet. Siddhe war nicht Teil ihrer Vorhersehung. Siddhe, die erschrocken und verwirrt die Frau im Mantel „Mutter“ nannte.
 
-Da erfüllte Zorn die Matronin. Mit einer einzigen Kraftanstrengung zerriss sie den Traum.
+Da erfüllte Zorn die Matrone. Mit einer einzigen Kraftanstrengung zerriss sie den Traum.
 
-Und während Rekja und Kudrun bereits erwachten, vermochten Bjørn und Ove kraft ihres Willens noch einige Augenblicke im zerfallenden Traum zu verweilen. Und sie sahen, wie die Matronin durch eine große Tür auf einen Balkon trat. Dort, über die Landschaft blickend, der Hexenkönig.
+Und während Rekja und Kudrun bereits erwachten, vermochten Bjørn und Ove kraft ihres Willens noch einige Augenblicke im zerfallenden Traum zu verweilen. Und sie sahen, wie die Matrone durch eine große Tür auf einen Balkon trat. Dort, über die Landschaft blickend, der Hexenkönig.
 
 Eine Landschaft aus Hügeln und Eisenwäldern, ein Fjord am Horizont. Später würden sie diesen Ort auf ihrer Karte wiederfinden und mit wachsendem Unbehagen erkennen, dass er nicht weit von den Dörfern des Hallharn-Klans lag.
 

@@ -25,7 +25,7 @@ Die eigentliche Reise führte zunächst den Weg zurück, den die Drifthall in de
 
 Nach wenigen Tagen endete die Seereise und der weitere Weg musste zu Fuß zurückgelegt werden. Der Wald hier war teilweise von Eisenholzbäumen durchsetzt und schien die Schicksalsträger nicht dulden zu wollen. Kudrun blieb unbeeindruckt, aber allen anderen machte das Vorankommen schwer zu schaffen, denn jede Wurzel und jeder Ast schienen sich ihnen in den Weg zu stellen.
 
-Bei Einbruch der Dunkelheit erreichten sie endlich ein Dorf, das im und unter dem Wald begraben lag. In den Überresten der Hütten fanden sich Skelette von Zwergen, allesamt von Eisenholzwurzeln durchbohrt. Den Beschreibungen nach musste dies das Heimatdorf Hroarrs sein, dem er vor mehr als 300 Jahren entflohen war, ehe er später Jarl der Knattle wurde.
+Bei Einbruch der Dunkelheit erreichten sie endlich ein Dorf, das im und unter dem Wald begraben lag. In den Überresten der Hütten fanden sich Skelette von Zwergen, allesamt von Eisenholzwurzeln durchbohrt. Den Beschreibungen nach musste dies das Heimatdorf Hroarrs sein, dem er vor über einhundert Jahren entflohen war, ehe er später Jarl der Knattle wurde.
 
 In der Nacht wurden sie von zwei Wesen, die die Völv Myling nennen, heimgesucht, den Geistern verstorbener Zwergenkinder, die Bjørn und Ove umklammerten. Rekja hatte ihr Kommen bemerkt, sie jedoch nicht als Bedrohung eingeschätzt. Bjørn sah dies anders und versuchte, den Geist gewaltsam abzuschütteln, wurde dabei jedoch schwer verletzt. Schließlich erkannten Kudrun und Ove, dass die Wesen lediglich eine letzte Ruhestätte suchten und brachten sie zu den Überresten eines Friedhofs, in dem die Geister sich bereitwillig in Baendur-Tradition bestatten ließen.
 

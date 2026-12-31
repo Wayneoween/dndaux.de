@@ -47,7 +47,7 @@ Bjørn trennte sie von den Wurzeln und versuchte, sie nach unten zu bringen. Sie
 
 Vielleicht.
 
-Hinter dem Schrank verbarg sich derselbe Geheimgang, der die Helden im Traum zu ihrer Begegnung mit der Matronin geführt hatte. Auch dieses Mal folgten sie ihm, bis hinauf auf den Dachboden des Turms.
+Hinter dem Schrank verbarg sich derselbe Geheimgang, der die Helden im Traum zu ihrer Begegnung mit der Matrone geführt hatte. Auch dieses Mal folgten sie ihm, bis hinauf auf den Dachboden des Turms.
 
 Doch dort wartete nicht die Matrone. Dort wartete ein ganzes Rudel Eichhörnchen.
 
