@@ -254,73 +254,48 @@ document.addEventListener('keydown', function (e) {
 
 // Automatic interlinking of glossary terms
 function setupGlossaryInterlinking() {
-  // Get all term names from the index links
-  const termLinks = document.querySelectorAll('.term-links a');
-  const termNames = Array.from(termLinks).map(link => {
-    return {
-      name: link.textContent,
-      href: link.getAttribute('href'),
-    };
+  const targets = new Map();
+  document.querySelectorAll('.term-links a').forEach(link => {
+    const name = link.textContent.trim().toLowerCase();
+    const href = link.getAttribute('href');
+    if (name && href?.startsWith('#term-')) targets.set(name, href);
   });
+  if (!targets.size) return;
 
-  // Sort by length (longest first) to avoid partial matches
-  termNames.sort((a, b) => b.name.length - a.name.length);
+  // Prefer a complete name over a shorter term inside it, including Nordic names.
+  const names = Array.from(targets.keys())
+    .sort((a, b) => b.length - a.length)
+    .map(name => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const pattern = new RegExp(`(?<![\\p{L}\\p{M}\\p{N}_])(?:${names.join('|')})(?![\\p{L}\\p{M}\\p{N}_])`, 'giu');
 
-  // Process each definition
-  document.querySelectorAll('.definition').forEach(definition => {
-    let html = definition.innerHTML;
+  document.querySelectorAll('.glossary-entry .definition').forEach(definition => {
+    const self = '#' + definition.closest('.glossary-entry').id;
+    const walker = document.createTreeWalker(definition, NodeFilter.SHOW_TEXT);
+    // Collect nodes before replacing them so the walker never revisits new links.
+    const nodes = [];
+    while (walker.nextNode()) {
+      if (!walker.currentNode.parentElement.closest('a, code, pre, script, style, textarea')) nodes.push(walker.currentNode);
+    }
 
-    termNames.forEach(term => {
-      // Skip if this is the current entry (avoid self-linking)
-      const currentEntry = definition.closest('.glossary-entry');
-      const currentTermName = currentEntry.querySelector('.term-title').textContent.trim();
-      if (currentTermName === term.name) return;
+    for (const node of nodes) {
+      const fragment = document.createDocumentFragment();
+      let offset = 0;
+      for (const match of node.data.matchAll(pattern)) {
+        const href = targets.get(match[0].toLowerCase());
+        if (!href || href === self) continue;
 
-      // Create a regex that matches the term as a whole word
-      // Use word boundaries but be careful with special characters
-      const escapedTerm = term.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-
-      // For terms with special characters, use a more flexible word boundary approach
-      const hasSpecialChars = /[äöüßÄÖÜðÐ]/.test(term.name);
-      let regex;
-
-      if (hasSpecialChars) {
-        // For special characters, use a simpler approach with space/punctuation boundaries
-        // Match when preceded/followed by whitespace, punctuation, hyphens, or string boundaries
-        regex = new RegExp(`(^|\\s|[.,;:!?\\(\\)\\[\\]"'\\-])${escapedTerm}(\\s|[.,;:!?\\(\\)\\[\\]"'\\-]|$)`, 'gi');
-      } else {
-        // For regular terms, use word boundaries
-        regex = new RegExp(`\\b${escapedTerm}\\b`, 'gi');
+        const link = document.createElement('a');
+        link.className = 'glossary-link';
+        link.setAttribute('href', href);
+        link.textContent = match[0];
+        fragment.append(node.data.slice(offset, match.index), link);
+        offset = match.index + match[0].length;
       }
-
-      // Only replace if not already inside a link
-      const linkRegex = /<a[^>]*>.*?<\/a>/gi;
-      const parts = html.split(linkRegex);
-      const links = html.match(linkRegex) || [];
-
-      // Process only the non-link parts
-      for (let i = 0; i < parts.length; i++) {
-        if (hasSpecialChars) {
-          // For special characters, preserve the boundaries in the replacement
-          parts[i] = parts[i].replace(regex, (match, before, after) => {
-            return `${before}<a href="${term.href}" class="glossary-link">${term.name}</a>${after}`;
-          });
-        } else {
-          parts[i] = parts[i].replace(regex, `<a href="${term.href}" class="glossary-link">${term.name}</a>`);
-        }
+      if (offset) {
+        fragment.append(node.data.slice(offset));
+        node.replaceWith(fragment);
       }
-
-      // Reassemble the HTML
-      html = '';
-      for (let i = 0; i < parts.length; i++) {
-        html += parts[i];
-        if (i < links.length) {
-          html += links[i];
-        }
-      }
-    });
-
-    definition.innerHTML = html;
+    }
   });
 }
 

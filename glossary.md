@@ -40,7 +40,7 @@ feature-img-position-y: 58%
   <nav class="glossary-index">
     <div class="term-links" data-term-count="{{ sorted_terms.size }}">
       {% for item in sorted_terms %}
-        <a href="#term-{{ item.term | downcase | url_encode }}">{{ item.term }}</a>
+        <a href="#term-{{ item.term | downcase | url_encode }}">{{ item.term | escape }}</a>
       {% endfor %}
     </div>
   </nav>
@@ -60,21 +60,21 @@ feature-img-position-y: 58%
         <div class="entry-content">
           <!-- Type label in top-right -->
           {% if item.type and item.type != '' %}
-            <span class="term-type">{{ item.type }}</span>
+            <span class="term-type">{{ item.type | escape }}</span>
           {% endif %}
 
           <!-- Image below type label (if exists) -->
           {% if item.image and item.image != '' %}
             <div class="image-content">
-              <img src="{{ item.image }}"
-                   alt="{{ item.image_alt | default: item.term }}"
+              <img src="{{ item.image | escape }}"
+                   alt="{{ item.image_alt | default: item.term | escape }}"
                    class="glossary-image">
             </div>
           {% endif %}
 
           <div class="text-content">
             <h3 class="term-title">
-              {{ item.term }}
+              {{ item.term | escape }}
               {% if item.destroyed == true %}
                 <span class="status-symbol destroyed" title="Zerstört">zerstört</span>
               {% endif %}
@@ -87,8 +87,10 @@ feature-img-position-y: 58%
               {% if item.more and item.more != '' %}
                 {{ item.more | markdownify }}
               {% endif %}
-              {% if item.url and item.url != '' and item.url != '#' %}
-                <a href="{{ item.url }}" class="source-link">Learn more →</a>
+              {% assign reference = item.url | default: '' | strip %}
+              {% assign prefix = reference | slice: 0, 8 | downcase %}
+              {% if prefix == 'https://' %}
+                <a href="{{ reference | escape }}" class="source-link">Mehr erfahren →</a>
               {% endif %}
             </div>
           </div>

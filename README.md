@@ -16,7 +16,9 @@ Each glossary entry supports the following fields:
 - **type**: Category of the term (Person, Vanir, Jötunn, etc.)
 - **image**: Optional image for the term
 - **image_alt**: Alt text for accessibility
-- **url**: Optional reference URL
+- **url**: Optional HTTPS reference URL
+
+Review changes to **definition** and **more** as you would a post. The glossary renders Markdown in these fields, including embedded HTML.
 
 ### How It Works
 
