@@ -11,7 +11,7 @@ position: 2
 <ul class="stories-list">
   {% for post in stories_posts %}
   <li class="stories-item">
-    <a class="stories-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <a class="stories-link" href="{{ post.url | relative_url }}">{% include blog/post_title.liquid title=post.title %}</a>
     <span class="stories-meta">{{ post.date | date: "%d.%m.%Y" }}</span>
   </li>
   {% endfor %}

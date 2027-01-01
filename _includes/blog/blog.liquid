@@ -3,19 +3,20 @@
     <article><section class="post-content"><p>There are no blog posts</p></section></article>
     {% endunless %}
     {% for post in paginator.posts %}
+    {% assign title_label = post.title | strip_html | escape %}
     <div class="post-teaser" data-testid="blog-post-teaser">
         {% if post.thumbnail %}
         <div class="post-img">
-            <a aria-label="{{ post.title }}" href="{{ post.url | relative_url }}">
-                <img alt="{{ post.title }}" src="{{ post.thumbnail | relative_url }}"{% if post.feature-img-position-x or post.feature-img-position-y %} style="height: 100%; object-fit: cover; object-position: {{ post.feature-img-position-x | default: 'center' }} {{ post.feature-img-position-y | default: 'center' }};"{% endif %}>
+            <a aria-label="{{ title_label }}" href="{{ post.url | relative_url }}">
+                <img alt="{{ title_label }}" src="{{ post.thumbnail | relative_url }}"{% if post.feature-img-position-x or post.feature-img-position-y %} style="height: 100%; object-fit: cover; object-position: {{ post.feature-img-position-x | default: 'center' }} {{ post.feature-img-position-y | default: 'center' }};"{% endif %}>
             </a>
         </div>
         {% endif %}
         <span>
           <header>
             <h1>
-              <a aria-label="{{ post.title }}" class="post-link" data-testid="blog-post-link" href="{{ post.url | relative_url }}">
-                {{ post.title }}
+              <a aria-label="{{ title_label }}" class="post-link" data-testid="blog-post-link" href="{{ post.url | relative_url }}">
+                {% include blog/post_title.liquid title=post.title %}
               </a>
             </h1>
             {% include blog/post_info.liquid author=post.author date=post.date %}
