@@ -37,7 +37,7 @@
         <div class="post-nav-next">
             <a href="{{ page.next.url | relative_url }}">
                 <p>{{ site.data.language.str_next_post }}</p>
-                {{ page.next.title }}
+                {% include blog/post_title.liquid title=page.next.title %}
             </a>
         </div>
         {% endif %}
@@ -45,7 +45,7 @@
         <div class="post-nav-prev">
             <a href="{{ page.previous.url | relative_url }}">
                 <p>{{ site.data.language.str_previous_post }}</p>
-                {{ page.previous.title }}
+                {% include blog/post_title.liquid title=page.previous.title %}
             </a>
         </div>
         {% endif %}
@@ -56,7 +56,7 @@
         <div class="post-nav-next">
             <a href="{{ nav_newer.url | relative_url }}">
                 <p>Nächster {{ nav_noun }}</p>
-                {{ nav_newer.title }}
+                {% include blog/post_title.liquid title=nav_newer.title %}
             </a>
         </div>
         {% endif %}
@@ -64,7 +64,7 @@
         <div class="post-nav-prev">
             <a href="{{ nav_older.url | relative_url }}">
                 <p>Vorheriger {{ nav_noun }}</p>
-                {{ nav_older.title }}
+                {% include blog/post_title.liquid title=nav_older.title %}
             </a>
         </div>
         {% endif %}

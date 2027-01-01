@@ -17,7 +17,7 @@ layout: default
             {% if page.hide_title %}
                 <div class="feature-image-padding"></div>
             {% else %}
-                <h1 id="{% if page.title %}{{ page.title | cgi_escape }}{% endif %}" class="title">{{ page.title }}</h1>
+                <h1 id="{% if page.title %}{{ page.title | cgi_escape }}{% endif %}" class="title">{% include blog/post_title.liquid title=page.title %}</h1>
                 {% include blog/post_info.liquid author=page.author date=page.date last_modified=page.last_modified %}
             {% endif %}
         </div>

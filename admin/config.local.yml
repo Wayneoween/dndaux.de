@@ -36,7 +36,13 @@ collections:
       - { label: 'Publish Date', name: 'date', widget: 'datetime' }
       - { label: 'Feature Image', name: 'feature-img', widget: 'image', required: false, multiple: false, hint: 'Main featured image that spans full-width of the page' }
       - { label: 'Last Modified', name: 'last_modified', widget: 'datetime', required: false, hint: 'When the post was last updated (optional)' }
-      - { label: 'Published', name: 'published', widget: 'boolean', default: true, hint: 'Turn off to save as a draft' }
+      - {
+          label: 'Published',
+          name: 'published',
+          widget: 'boolean',
+          default: true,
+          hint: 'Turn off to hide this post on the site. Drafts are public on GitHub, and uploaded images can still be served on the site.',
+        }
       - {
           label: 'Body',
           name: 'body',

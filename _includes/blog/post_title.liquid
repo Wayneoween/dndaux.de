@@ -1,0 +1,2 @@
+{%- comment -%}Vers 27 uses emphasis. Keep only the two literal tags in visible titles.{%- endcomment -%}
+{{- include.title | escape | replace: '&lt;em&gt;', '<em>' | replace: '&lt;/em&gt;', '</em>' -}}
