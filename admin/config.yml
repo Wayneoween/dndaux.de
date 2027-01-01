@@ -82,4 +82,4 @@ collections:
               - { label: 'Type', name: 'type', widget: 'select', options: ['Ereignis', 'Gegenstand', 'Klan', 'Ort', 'Person', 'Vanir', 'Jötunn'], default: 'Person' }
               - { label: 'Image', name: 'image', widget: 'image', required: false, multiple: false, hint: 'Upload an image for this glossary term' }
               - { label: 'Image Alt Text', name: 'image_alt', widget: 'string', required: false, hint: 'Description for accessibility' }
-              - { label: 'Reference URL', name: 'url', widget: 'string', required: false }
+              - { label: 'Reference URL', name: 'url', widget: 'string', required: false, hint: 'Use an HTTPS URL. Other links are hidden.' }
